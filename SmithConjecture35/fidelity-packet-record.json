@@ -1,0 +1,50 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "1fe5442e647fd24c8e9b46bc2c0e9ede319152e8e951a5b6cd53385892a2b40a",
+    "lake-manifest.json": "09e725d004dae60dc76db446db008e01792aebce4399627e16c63ca7b24fa9bb",
+    "lakefile.toml": "1d8cdf75e9808e01c2e7b4cbc09cad166f4520163e982e2cdfe789ca44e48db8",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "4f98e9d90b5f9c4e3878e10e64e0a933d65da7a611e5519ffa6e5955c60742b4",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "SmithConjecture35.permEZ_power_polynomial",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SmithConjecture35.smith_prop_32",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      }
+    ],
+    "nonvacuity": {
+      "SmithConjecture35.isSumIndecomposable_iff_no_directSum": "∃ (n : ℕ) (π : Equiv.Perm (Fin n)), True",
+      "SmithConjecture35.permEZ_power_polynomial": "∃ (a : ℕ) (l : ℕ) (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (_ : SmithConjecture35.IsSumIndecomposable α) (_ : SmithConjecture35.IsSumIndecomposable lam) (_ : 2 ≤ l) (m : ℕ) (n : ℕ) (_ : 1 ≤ m) (_ : m ≤ n), True",
+      "SmithConjecture35.position_avoidance_dual": "∃ (k : ℕ) (n : ℕ) (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)), True",
+      "SmithConjecture35.smith_conjecture_35": "∃ (a : ℕ) (l : ℕ) (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (_ : SmithConjecture35.IsSumIndecomposable α) (_ : SmithConjecture35.IsSumIndecomposable lam) (_ : SmithConjecture35.permEZ α lam = 0) (m : ℕ) (n : ℕ) (_ : 1 ≤ m) (_ : 1 ≤ n), True",
+      "SmithConjecture35.smith_prop_32": "∃ (l : ℕ) (lam : Equiv.Perm (Fin l)) (_ : SmithConjecture35.IsSumIndecomposable lam) (_ : 2 ≤ l) (m : ℕ) (n : ℕ) (_ : 1 ≤ m) (_ : m ≤ n), True",
+      "SmithConjecture35.two_block_cancellation": "∃ (a : ℕ) (l : ℕ) (b : ℕ) (t : ℕ) (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (β : Equiv.Perm (Fin b)) (π : Equiv.Perm (Fin t)) (_ : SmithConjecture35.IsSumIndecomposable α) (_ : SmithConjecture35.IsSumIndecomposable lam) (_ : 2 ≤ l), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "SmithConjecture35.isSumIndecomposable_iff_no_directSum": "180066e4c00f67a6eb9d99a6a305751abd714cbc38cd9203c3832306184c41ce",
+      "SmithConjecture35.permEZ_power_polynomial": "c822fe60e7e898985c3ca6c6b0422469e441f5d6ea454a7418238b696f3db741",
+      "SmithConjecture35.position_avoidance_dual": "4365f7516506a5deed63442abded348ee2940341988d3137c867132640acf487",
+      "SmithConjecture35.smith_conjecture_35": "e4fbedb61bb847057f001dd33dcc5c9c0b1fcb3c6de4b4a832522b62c8501871",
+      "SmithConjecture35.smith_prop_32": "7a77398f22b1e33142e82bf15aa00deebf05cceb5af134e4c0380a2264047ebe",
+      "SmithConjecture35.two_block_cancellation": "d97fc4f97d14aca885f5a38127f9dae21127a10f516569d184c8236a5bd8bfa2"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "SmithConjecture35"
+}

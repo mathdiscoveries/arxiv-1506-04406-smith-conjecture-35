@@ -1,0 +1,86 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "title": "Proof of Smith's Conjecture 35 via a Two-Block Cancellation Identity for the Permutation Poset EZ Invariant (arXiv:1506.04406)",
+  "description": "Standalone pure-kernel Lean 4.35 + Mathlib formalization proving Conjecture 35 of Jason P. Smith (arXiv:1506.04406v3, p. 16) on the permutation pattern poset EZ invariant via a stronger two-block cancellation identity. The 3 main theorems and 3 supporting results (6 compared declarations) are proved unconditionally (zero sorry in any proof, while Challenge.lean intentionally holds 6 Palomar Comparator sorry placeholders, zero native_decide, zero external Lean barriers, standard axioms only): for sum-indecomposable alpha and lambda with |lambda| >= 2 and arbitrary beta, pi, EZ(alpha + lambda + beta, alpha + lambda + pi) - EZ(lambda + beta, lambda + pi) = EZ(alpha, lambda) * (EZ(lambda + beta, pi) - EZ(alpha + lambda + beta, pi)), settling Conjecture 35 for all positive m, n (including |lambda| = 1) and yielding the exact closed-form polynomial in EZ(alpha, lambda) and Smith's Proposition 32. No prior proof was found in the searches logged. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1506-04406-smith-conjecture-35",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "combinatorics",
+    "permutation pattern poset",
+    "Mobius function",
+    "EZ invariant",
+    "direct sum",
+    "sum-indecomposable permutation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1506-04406-smith-conjecture-35",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1506.04406",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.48730/vddr-1818",
+      "relation": "references",
+      "resource_type": "publication-thesis"
+    },
+    {
+      "identifier": "https://doi.org/10.46298/dmtcs.6376",
+      "relation": "references",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/0902.4011",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1305.5569",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1705.08676",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1710.03122",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2012.13795",
+      "relation": "references",
+      "resource_type": "publication-thesis"
+    },
+    {
+      "identifier": "https://doi.org/10.4310/JOC.2010.v1.n1.a3",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.jcta.2015.02.009",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.disc.2018.02.012",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

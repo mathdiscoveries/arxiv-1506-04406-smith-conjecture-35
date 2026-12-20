@@ -1,0 +1,1126 @@
+{
+  "status": "PASS",
+  "verify_file": "SmithConjecture35/Verify.lean",
+  "print_axioms_statements": 74,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 111,
+      "kind": "nat_truncating_sub",
+      "declaration": "SmithConjecture35.permEZ_power_polynomial",
+      "snippet": "∑ k ∈ Finset.range (n - m + 1),",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 122,
+      "kind": "nat_truncating_sub",
+      "declaration": "SmithConjecture35.smith_prop_32",
+      "snippet": "(-1 : ℤ) ^ (n - m + 1) * ((Nat.choose (n - 1) (m - 1) : ℕ) : ℤ)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 88,
+      "kind": "nat_truncating_sub",
+      "declaration": "SmithConjecture35.two_block_cancellation",
+      "snippet": "permEZ (directSum α (directSum lam β)) (directSum α (directSum lam π)) -",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 6,
+    "exact_lean_claims": 6,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 6,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "SmithConjecture35",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "SmithConjecture35/Sanity.lean",
+  "source_files": 7,
+  "sources_sha256": "71430ddb33a1fd59396229d2a8d2b9716e4efbf13eddb7b2d643a706f5c37a31",
+  "per_file_sha256": {
+    "SmithConjecture35.lean": "4208b77d72a6456e22064efe7386ae13231bc13f7e894206aef966f7d56ca80a",
+    "SmithConjecture35/Abstract.lean": "c23233aed8f32db29ceee6e551ea055020e47076e14ab5f6320517e560c93058",
+    "SmithConjecture35/Defs.lean": "b568ed1e3ec08be7dcc7d0f00d4ed5900d2930e313914bdb1bf577713222c235",
+    "SmithConjecture35/Main.lean": "08e6d5556f8360830f0e2636e5ef67e679228dc960700d7182b82a806e10bc24",
+    "SmithConjecture35/PermPoset.lean": "8ce75ac2fb762e14c1273b578c99457e440602c81232274fc3d57cd4c828ee8d",
+    "SmithConjecture35/Sanity.lean": "595c19b446f53d2d0ba7808cce2a46824a1d0e38f6c9eb731307110fe8007391",
+    "SmithConjecture35/Verify.lean": "e0c590ada606b88f0038ec5023f5518b104c6556c76128a12d8d0f4392071820"
+  },
+  "inputs_sha256": {
+    "SmithConjecture35/Verify.lean": "e0c590ada606b88f0038ec5023f5518b104c6556c76128a12d8d0f4392071820",
+    "SmithConjecture35.lean": "4208b77d72a6456e22064efe7386ae13231bc13f7e894206aef966f7d56ca80a",
+    "SmithConjecture35/Abstract.lean": "c23233aed8f32db29ceee6e551ea055020e47076e14ab5f6320517e560c93058",
+    "SmithConjecture35/Defs.lean": "b568ed1e3ec08be7dcc7d0f00d4ed5900d2930e313914bdb1bf577713222c235",
+    "SmithConjecture35/Main.lean": "08e6d5556f8360830f0e2636e5ef67e679228dc960700d7182b82a806e10bc24",
+    "SmithConjecture35/PermPoset.lean": "8ce75ac2fb762e14c1273b578c99457e440602c81232274fc3d57cd4c828ee8d",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "09e725d004dae60dc76db446db008e01792aebce4399627e16c63ca7b24fa9bb"
+  },
+  "per_file_code_signatures": {
+    "SmithConjecture35.lean": {
+      "code_sha256": "9024ee68992c7ba7faa26e32e94e63bb222805868084a670c473d625d3253dd9",
+      "code_lines": 5,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SmithConjecture35/Abstract.lean": {
+      "code_sha256": "e2e18fdd01215b68d1c5436d8c512839da8b9fbf4ca93559cb5d870ea52ba6c7",
+      "code_lines": 308,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ],
+        [
+          258,
+          false,
+          "decl_doc"
+        ],
+        [
+          270,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SmithConjecture35/Defs.lean": {
+      "code_sha256": "40ded07e691b9c0d3f8240be12cc7cd40c440272a83cbc95538460174fe19b9b",
+      "code_lines": 36,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SmithConjecture35/Main.lean": {
+      "code_sha256": "c4ef8336ff2bdffbb03e680ff9aa62864ae972a6dea6259845f92d1b58414b34",
+      "code_lines": 284,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SmithConjecture35/PermPoset.lean": {
+      "code_sha256": "e8de807f9c51fb717566a5416df5a479adefc5450c620293c1415f34ba55cedd",
+      "code_lines": 1616,
+      "doc_slots": [
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          55,
+          false,
+          "mod_doc"
+        ],
+        [
+          173,
+          false,
+          "mod_doc"
+        ],
+        [
+          173,
+          false,
+          "decl_doc"
+        ],
+        [
+          393,
+          false,
+          "mod_doc"
+        ],
+        [
+          470,
+          false,
+          "mod_doc"
+        ],
+        [
+          513,
+          false,
+          "decl_doc"
+        ],
+        [
+          635,
+          false,
+          "mod_doc"
+        ],
+        [
+          690,
+          false,
+          "mod_doc"
+        ],
+        [
+          865,
+          false,
+          "mod_doc"
+        ],
+        [
+          939,
+          false,
+          "mod_doc"
+        ],
+        [
+          939,
+          false,
+          "decl_doc"
+        ],
+        [
+          1069,
+          false,
+          "decl_doc"
+        ],
+        [
+          1271,
+          false,
+          "decl_doc"
+        ],
+        [
+          1428,
+          false,
+          "decl_doc"
+        ],
+        [
+          1551,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SmithConjecture35/Sanity.lean": {
+      "code_sha256": "b293311cc2507b9b5696b0b62a16f4617c2e5bbe8d42d9693e78214d75ba713c",
+      "code_lines": 307,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "mod_doc"
+        ],
+        [
+          199,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SmithConjecture35/Verify.lean": {
+      "code_sha256": "499cbb3f518ec08927dfa239785d97d2ce5355937651f0aa1b66812f8c83bae6",
+      "code_lines": 76,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "09e725d004dae60dc76db446db008e01792aebce4399627e16c63ca7b24fa9bb",
+    "lakefile.toml": "1d8cdf75e9808e01c2e7b4cbc09cad166f4520163e982e2cdfe789ca44e48db8"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "SmithConjecture35.Sanity.sanity_permEZ_pos",
+      "SmithConjecture35.Sanity.sanity_rightmostSupports_pos",
+      "SmithConjecture35.Sanity.permEZ_perm21_perm2413",
+      "SmithConjecture35.Sanity.sanity_permEZ_neg",
+      "SmithConjecture35.Sanity.perm2413_indec",
+      "SmithConjecture35.Sanity.witness_two_block_cancellation",
+      "SmithConjecture35.Sanity.sanity_permPow_pos",
+      "SmithConjecture35.Sanity.sanity_adjStep_pos",
+      "SmithConjecture35.Sanity.sanity_directSum_neg",
+      "SmithConjecture35.Sanity.rightmostSupports_perm21_perm2413",
+      "SmithConjecture35.Sanity.witness_permEZ_power_polynomial",
+      "SmithConjecture35.Sanity.perm2413_no_adj",
+      "SmithConjecture35.Sanity.sanity_isSumIndecomposable_neg",
+      "SmithConjecture35.Sanity.sanity_adjStep_neg",
+      "SmithConjecture35.Sanity.sanity_isRightmostSupport_pos",
+      "SmithConjecture35.Sanity.sanity_isRightmostSupport_neg",
+      "SmithConjecture35.Sanity.sanity_permPow_neg",
+      "SmithConjecture35.Sanity.witness_isSumIndecomposable_iff_no_directSum",
+      "SmithConjecture35.Sanity.sanity_rightmostSupports_neg",
+      "SmithConjecture35.Sanity.perm21_indec",
+      "SmithConjecture35.Sanity.witness_smith_conjecture_35",
+      "SmithConjecture35.Sanity.sanity_directSum_pos",
+      "SmithConjecture35.Sanity.witness_position_avoidance_dual",
+      "SmithConjecture35.Sanity.sanity_isSumIndecomposable_pos",
+      "SmithConjecture35.Sanity.witness_smith_prop_32"
+    ],
+    "nonvacuous_witnesses": 4,
+    "positive_tests": 11,
+    "negative_tests": 8,
+    "errors": []
+  },
+  "declarations_verified": 74,
+  "axioms_stdout_sha256": "4a0891227e2ce2a9d99fc221a371949df7a53c59ee6fe238e58db2d23bb35202",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "SmithConjecture35.Abstract.alt_eq_sum": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] (f : (V → Bool) → Int),   Eq (SmithConjecture35.Abstract.alt f)     (Finset.univ.sum fun s => instHMul.hMul (Finset.univ.prod fun v => SmithConjecture35.Abstract.wt (s v)) (f s))",
+      "SmithConjecture35.Abstract.prod_ind": "∀ {V : Type} [inst : Fintype V] (p : V → Prop),   Eq (Finset.univ.prod fun i => SmithConjecture35.Abstract.ind (p i)) (SmithConjecture35.Abstract.ind (∀ (i : V), p i))",
+      "SmithConjecture35.Abstract.sieve": "∀ {V : Type} [inst : Fintype V] (p : V → Prop),   Eq (SmithConjecture35.Abstract.alt fun s => SmithConjecture35.Abstract.ind (∀ (v : V), Eq (s v) Bool.true → p v))     (SmithConjecture35.Abstract.ind (Not (Exists fun v => p v)))",
+      "SmithConjecture35.Abstract.exchange": "∀ {V W : Type} [inst : Fintype V] [inst_1 : Fintype W] (f : (V → Bool) → (W → Bool) → Int),   Eq (SmithConjecture35.Abstract.alt fun s => SmithConjecture35.Abstract.alt (f s))     (SmithConjecture35.Abstract.alt fun t => SmithConjecture35.Abstract.alt fun s => f s t)",
+      "SmithConjecture35.Abstract.alt_equiv": "∀ {V W : Type} [inst : Fintype V] [inst_1 : Fintype W] (e : Equiv V W) (f : (W → Bool) → Int),   Eq (SmithConjecture35.Abstract.alt f)     (SmithConjecture35.Abstract.alt fun s => f (Function.comp s (EquivLike.toFunLike.coe e.symm)))",
+      "SmithConjecture35.Abstract.alt_split": "∀ {V W : Type} [inst : Fintype V] [inst_1 : Fintype W] (f : (Sum V W → Bool) → Int),   Eq (SmithConjecture35.Abstract.alt f)     (SmithConjecture35.Abstract.alt fun s => SmithConjecture35.Abstract.alt fun t => f (Sum.elim s t))",
+      "SmithConjecture35.Abstract.alt_sub": "∀ {V : Type} [inst : Fintype V] (f g : (V → Bool) → Int),   Eq (SmithConjecture35.Abstract.alt fun s => instHSub.hSub (f s) (g s))     (instHSub.hSub (SmithConjecture35.Abstract.alt f) (SmithConjecture35.Abstract.alt g))",
+      "SmithConjecture35.Abstract.alt_mul_left": "∀ {V : Type} [inst : Fintype V] (c : Int) (f : (V → Bool) → Int),   Eq (SmithConjecture35.Abstract.alt fun s => instHMul.hMul c (f s))     (instHMul.hMul c (SmithConjecture35.Abstract.alt f))",
+      "SmithConjecture35.Abstract.alt_const": "∀ {V : Type} [inst : Fintype V] [Nonempty V] (z : Int), Eq (SmithConjecture35.Abstract.alt fun x => z) 0",
+      "SmithConjecture35.Abstract.alt_full": "∀ {V : Type} [inst : Fintype V],   Eq (SmithConjecture35.Abstract.alt fun s => SmithConjecture35.Abstract.ind (SmithConjecture35.Abstract.full s)) 1",
+      "SmithConjecture35.Abstract.marginal": "∀ {V : Type} [inst : Fintype V] [Nonempty V] (g h : Prop),   (h → g) →     Eq       (SmithConjecture35.Abstract.alt fun s =>         SmithConjecture35.Abstract.ind (Not (Or (And (SmithConjecture35.Abstract.full s) g) h)))       (instHSub.hSub (SmithConjecture35.Abstract.ind (Not g)) (SmithConjecture35.Abstract.ind (Not h)))",
+      "SmithConjecture35.Abstract.dual": "∀ {V : Type} [inst : Fintype V] (e : SmithConjecture35.Abstract.Fam V),   Eq (SmithConjecture35.Abstract.EZ e)     (SmithConjecture35.Abstract.alt fun s => SmithConjecture35.Abstract.ind (Not (SmithConjecture35.Abstract.Fits e s)))",
+      "SmithConjecture35.Abstract.EZ_eq_of_equiv_fits": "∀ {V W : Type} [Fintype V] [Fintype W] (φ : Equiv V W) (e₁ : SmithConjecture35.Abstract.Fam V)   (e₂ : SmithConjecture35.Abstract.Fam W),   (∀ (s : W → Bool),       Iff (SmithConjecture35.Abstract.Fits e₂ s)         (SmithConjecture35.Abstract.Fits e₁ (Function.comp s (EquivLike.toFunLike.coe φ)))) →     Eq (SmithConjecture35.Abstract.EZ e₂) (SmithConjecture35.Abstract.EZ e₁)",
+      "SmithConjecture35.Abstract.fits_all": "∀ {V : Type} (s : V → Bool),   Iff (SmithConjecture35.Abstract.Fits (SmithConjecture35.Abstract.allPos V) s) (SmithConjecture35.Abstract.full s)",
+      "SmithConjecture35.Abstract.fits_skip": "∀ {V : Type} (s : V → Bool), SmithConjecture35.Abstract.Fits (SmithConjecture35.Abstract.skip V) s",
+      "SmithConjecture35.Abstract.fits_none": "∀ {V : Type} (s : V → Bool), Not (SmithConjecture35.Abstract.Fits (SmithConjecture35.Abstract.nonePos V) s)",
+      "SmithConjecture35.Abstract.fits_either": "∀ {V : Type} (e f : SmithConjecture35.Abstract.Fam V) (s : V → Bool),   Iff (SmithConjecture35.Abstract.Fits (SmithConjecture35.Abstract.either e f) s)     (Or (SmithConjecture35.Abstract.Fits e s) (SmithConjecture35.Abstract.Fits f s))",
+      "SmithConjecture35.Abstract.fits_join": "∀ {V W : Type} (e : SmithConjecture35.Abstract.Fam V) (f : SmithConjecture35.Abstract.Fam W) (s : Sum V W → Bool),   Iff (SmithConjecture35.Abstract.Fits (SmithConjecture35.Abstract.join e f) s)     (And (SmithConjecture35.Abstract.Fits e (Function.comp s Sum.inl))       (SmithConjecture35.Abstract.Fits f (Function.comp s Sum.inr)))",
+      "SmithConjecture35.Abstract.fits_cut": "∀ {V W : Type} (e : SmithConjecture35.Abstract.Fam V) (f : SmithConjecture35.Abstract.Fam W) (s : V → Bool)   (t : W → Bool),   Iff (SmithConjecture35.Abstract.Fits (SmithConjecture35.Abstract.join e f) (Sum.elim s t))     (And (SmithConjecture35.Abstract.Fits e s) (SmithConjecture35.Abstract.Fits f t))",
+      "SmithConjecture35.Abstract.flipSplit": "∀ {V W : Type} [inst : Fintype V] [inst_1 : Fintype W] (f : (Sum V W → Bool) → Int),   Eq (SmithConjecture35.Abstract.alt f)     (SmithConjecture35.Abstract.alt fun z => SmithConjecture35.Abstract.alt fun y => f (Sum.elim y z))",
+      "SmithConjecture35.Abstract.rotate": "∀ {V W U : Type} [inst : Fintype U] [inst_1 : Fintype V] [inst_2 : Fintype W] (f : (Sum U (Sum V W) → Bool) → Int),   Eq (SmithConjecture35.Abstract.alt f)     (SmithConjecture35.Abstract.alt fun z =>       SmithConjecture35.Abstract.alt fun y => SmithConjecture35.Abstract.alt fun x => f (Sum.elim x (Sum.elim y z)))",
+      "SmithConjecture35.Abstract.alt_inner_step": "∀ {V : Type} [inst : Fintype V] [Nonempty V] (e : SmithConjecture35.Abstract.Fam V) (hq hp : Prop),   (hp → hq) →     Eq       (SmithConjecture35.Abstract.alt fun y =>         SmithConjecture35.Abstract.ind (Not (Or (And (SmithConjecture35.Abstract.Fits e y) hq) hp)))       (instHMul.hMul (SmithConjecture35.Abstract.EZ e)         (instHSub.hSub (SmithConjecture35.Abstract.ind (Not hp)) (SmithConjecture35.Abstract.ind (Not hq))))",
+      "SmithConjecture35.Abstract.EZ_inner_step": "∀ {V W : Type} [Fintype V] [Nonempty V] [Fintype W] (e : SmithConjecture35.Abstract.Fam V)   (q p : SmithConjecture35.Abstract.Fam W),   (∀ (s : W → Bool), SmithConjecture35.Abstract.Fits p s → SmithConjecture35.Abstract.Fits q s) →     Eq       (SmithConjecture35.Abstract.EZ         (SmithConjecture35.Abstract.either (SmithConjecture35.Abstract.join e q)           (SmithConjecture35.Abstract.join (SmithConjecture35.Abstract.skip V) p)))       (instHMul.hMul (SmithConjecture35.Abstract.EZ e)         (instHSub.hSub (SmithConjecture35.Abstract.EZ p) (SmithConjecture35.Abstract.EZ q)))",
+      "SmithConjecture35.Abstract.EZ_plain_step": "∀ {V W : Type} [Fintype V] [Nonempty V] [Fintype W] (b q : SmithConjecture35.Abstract.Fam W),   (∀ (s : W → Bool), SmithConjecture35.Abstract.Fits q s → SmithConjecture35.Abstract.Fits b s) →     Eq (SmithConjecture35.Abstract.EZ (SmithConjecture35.Abstract.plain V b q))       (instHSub.hSub (SmithConjecture35.Abstract.EZ b) (SmithConjecture35.Abstract.EZ q))",
+      "SmithConjecture35.Abstract.cancellation_general": "∀ {V W : Type} (U : Type) [Fintype U] [Nonempty U] [Fintype V] [Nonempty V] [Fintype W]   (e : SmithConjecture35.Abstract.Fam V) (b q p : SmithConjecture35.Abstract.Fam W),   (∀ (s : W → Bool), SmithConjecture35.Abstract.Fits p s → SmithConjecture35.Abstract.Fits q s) →     Eq       (instHSub.hSub (SmithConjecture35.Abstract.EZ (SmithConjecture35.Abstract.padded U e b q p))         (SmithConjecture35.Abstract.EZ (SmithConjecture35.Abstract.plain V b q)))       (instHMul.hMul (SmithConjecture35.Abstract.EZ e)         (instHSub.hSub (SmithConjecture35.Abstract.EZ q) (SmithConjecture35.Abstract.EZ p)))",
+      "SmithConjecture35.Abstract.EZ_prepend_full": "∀ {W U : Type} [Fintype U] [Nonempty U] [Fintype W] [Nonempty W] (q : SmithConjecture35.Abstract.Fam W),   Eq (SmithConjecture35.Abstract.EZ (SmithConjecture35.Abstract.join (SmithConjecture35.Abstract.allPos U) q))     (SmithConjecture35.Abstract.EZ q)",
+      "SmithConjecture35.directSum_castAdd": "∀ {m n : Nat} (σ : Equiv.Perm (Fin m)) (τ : Equiv.Perm (Fin n)) (i : Fin m),   Eq (EquivLike.toFunLike.coe (SmithConjecture35.directSum σ τ) (Fin.castAdd n i))     (Fin.castAdd n (EquivLike.toFunLike.coe σ i))",
+      "SmithConjecture35.directSum_natAdd": "∀ {m n : Nat} (σ : Equiv.Perm (Fin m)) (τ : Equiv.Perm (Fin n)) (j : Fin n),   Eq (EquivLike.toFunLike.coe (SmithConjecture35.directSum σ τ) (Fin.natAdd m j))     (Fin.natAdd m (EquivLike.toFunLike.coe τ j))",
+      "SmithConjecture35.directSum_lt_iff": "∀ {m n : Nat} (σ : Equiv.Perm (Fin m)) (τ : Equiv.Perm (Fin n)) (i : Fin (instHAdd.hAdd m n)),   Iff (instLTNat.lt (EquivLike.toFunLike.coe (SmithConjecture35.directSum σ τ) i).val m) (instLTNat.lt i.val m)",
+      "SmithConjecture35.directSum_ge_iff": "∀ {m n : Nat} (σ : Equiv.Perm (Fin m)) (τ : Equiv.Perm (Fin n)) (i : Fin (instHAdd.hAdd m n)),   Iff (instLENat.le m (EquivLike.toFunLike.coe (SmithConjecture35.directSum σ τ) i).val) (instLENat.le m i.val)",
+      "SmithConjecture35.permPow_one_apply": "∀ {n : Nat} (i : Fin (instHMul.hMul 1 n)),   Eq (EquivLike.toFunLike.coe (SmithConjecture35.permPow (Equiv.refl (Fin 1)) n) i).val i.val",
+      "SmithConjecture35.isSumIndecomposable_zero_ne_zero": "∀ {n : Nat} {π : Equiv.Perm (Fin n)},   SmithConjecture35.IsSumIndecomposable π → ∀ (hn : instLENat.le 2 n), Ne (EquivLike.toFunLike.coe π ⟨0, ⋯⟩).val 0",
+      "SmithConjecture35.isSumIndecomposable_last_ne_last": "∀ {n : Nat} {π : Equiv.Perm (Fin n)},   SmithConjecture35.IsSumIndecomposable π →     ∀ (hn : instLENat.le 2 n), Ne (EquivLike.toFunLike.coe π ⟨instHSub.hSub n 1, ⋯⟩).val (instHSub.hSub n 1)",
+      "SmithConjecture35.isSumIndecomposable_has_inversion": "∀ {n : Nat} {π : Equiv.Perm (Fin n)},   SmithConjecture35.IsSumIndecomposable π →     instLENat.le 2 n →       Exists fun a =>         Exists fun b =>           And (instLTFin.lt a b) (instLTFin.lt (EquivLike.toFunLike.coe π b) (EquivLike.toFunLike.coe π a))",
+      "SmithConjecture35.isSumIndecomposable_iff_no_directSum_aux": "∀ {n : Nat} (π : Equiv.Perm (Fin n)),   Iff (SmithConjecture35.IsSumIndecomposable π)     (And (instLTNat.lt 0 n)       (Not         (Exists fun m =>           Exists fun k =>             Exists fun h =>               Exists fun σ =>                 Exists fun τ =>                   And (instLTNat.lt 0 m)                     (And (instLTNat.lt 0 k)                       (∀ (i : Fin (instHAdd.hAdd m k)),                         Eq (EquivLike.toFunLike.coe π (Fin.cast h i)).val                           (EquivLike.toFunLike.coe (SmithConjecture35.directSum σ τ) i).val)))))",
+      "SmithConjecture35.fits_permFam_iff": "∀ {k n : Nat} (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)) (s : Fin n → Bool),   Iff (SmithConjecture35.Abstract.Fits (SmithConjecture35.permFam σ π) s)     (Exists fun S =>       And (SmithConjecture35.IsRightmostSupport σ π S)         (∀ (x : Fin n), SetLike.instMembership.mem S x → Eq (s x) Bool.false))",
+      "SmithConjecture35.fits_permFam_zero": "∀ {n : Nat} (σ : Equiv.Perm (Fin 0)) (π : Equiv.Perm (Fin n)) (s : Fin n → Bool),   SmithConjecture35.Abstract.Fits (SmithConjecture35.permFam σ π) s",
+      "SmithConjecture35.not_fits_permFam_of_gt": "∀ {k n : Nat} (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)),   instLTNat.lt n k → ∀ (s : Fin n → Bool), Not (SmithConjecture35.Abstract.Fits (SmithConjecture35.permFam σ π) s)",
+      "SmithConjecture35.permEZ_eq_abstractEZ": "∀ {k n : Nat} (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)),   Eq (SmithConjecture35.permEZ σ π) (SmithConjecture35.Abstract.EZ (SmithConjecture35.permFam σ π))",
+      "SmithConjecture35.position_avoidance_dual_aux": "∀ {k n : Nat} (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)),   Eq (SmithConjecture35.permEZ σ π)     ((Finset.filter           (fun U =>             ∀ (S : Finset (Fin n)),               SetLike.instMembership.mem (SmithConjecture35.rightmostSupports σ π) S →                 Not (Finset.instPartialOrder.le S U))           Finset.univ.powerset).sum       fun U => instHPow.hPow (-1) (Finset.instSDiff.sdiff Finset.univ U).card)",
+      "SmithConjecture35.permEZ_congr": "∀ {k₁ k₂ n₁ n₂ : Nat} {σ₁ : Equiv.Perm (Fin k₁)} {σ₂ : Equiv.Perm (Fin k₂)} {π₁ : Equiv.Perm (Fin n₁)}   {π₂ : Equiv.Perm (Fin n₂)} (hk : Eq k₁ k₂) (hn : Eq n₁ n₂),   (∀ (a : Fin k₁), Eq (EquivLike.toFunLike.coe σ₁ a).val (EquivLike.toFunLike.coe σ₂ (Fin.cast hk a)).val) →     (∀ (x : Fin n₁), Eq (EquivLike.toFunLike.coe π₁ x).val (EquivLike.toFunLike.coe π₂ (Fin.cast hn x)).val) →       Eq (SmithConjecture35.permEZ σ₁ π₁) (SmithConjecture35.permEZ σ₂ π₂)",
+      "SmithConjecture35.permEZ_of_gt": "∀ {k n : Nat} (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)),   instLTNat.lt 0 n → instLTNat.lt n k → Eq (SmithConjecture35.permEZ σ π) 0",
+      "SmithConjecture35.permEZ_zero_host": "∀ {k : Nat} (σ : Equiv.Perm (Fin k)), instLTNat.lt 0 k → ∀ (π : Equiv.Perm (Fin 0)), Eq (SmithConjecture35.permEZ σ π) 1",
+      "SmithConjecture35.permEZ_zero_pattern": "∀ {n : Nat} (σ : Equiv.Perm (Fin 0)) (π : Equiv.Perm (Fin n)), Eq (SmithConjecture35.permEZ σ π) 0",
+      "SmithConjecture35.permEZ_self": "∀ {n : Nat} (π : Equiv.Perm (Fin n)), instLTNat.lt 0 n → Eq (SmithConjecture35.permEZ π π) (-1)",
+      "SmithConjecture35.fits_directSum_right": "∀ {k₁ k₂ n : Nat} (σ₁ : Equiv.Perm (Fin k₁)) (σ₂ : Equiv.Perm (Fin k₂)) (π : Equiv.Perm (Fin n)) (s : Fin n → Bool),   SmithConjecture35.Abstract.Fits (SmithConjecture35.permFam (SmithConjecture35.directSum σ₁ σ₂) π) s →     SmithConjecture35.Abstract.Fits (SmithConjecture35.permFam σ₂ π) s",
+      "SmithConjecture35.occ_indec_in_directSum": "∀ {k m n : Nat} {σ : Equiv.Perm (Fin k)},   SmithConjecture35.IsSumIndecomposable σ →     ∀ {π₁ : Equiv.Perm (Fin m)} {π₂ : Equiv.Perm (Fin n)} {f : Fin k → Fin (instHAdd.hAdd m n)},       (∀ (a b : Fin k), instLTFin.lt a b → instLTFin.lt (f a) (f b)) →         (∀ (a b : Fin k),             Iff (instLTFin.lt (EquivLike.toFunLike.coe σ a) (EquivLike.toFunLike.coe σ b))               (instLTFin.lt (EquivLike.toFunLike.coe (SmithConjecture35.directSum π₁ π₂) (f a))                 (EquivLike.toFunLike.coe (SmithConjecture35.directSum π₁ π₂) (f b)))) →           Or (∀ (a : Fin k), instLTNat.lt (f a).val m) (∀ (a : Fin k), instLENat.le m (f a).val)",
+      "SmithConjecture35.adjStep_directSum_left": "∀ {m n : Nat} (π₁ : Equiv.Perm (Fin m)) (π₂ : Equiv.Perm (Fin n)) (i j : Fin m),   Iff (SmithConjecture35.AdjStep (SmithConjecture35.directSum π₁ π₂) (Fin.castAdd n i) (Fin.castAdd n j))     (SmithConjecture35.AdjStep π₁ i j)",
+      "SmithConjecture35.adjStep_directSum_right": "∀ {m n : Nat} (π₁ : Equiv.Perm (Fin m)) (π₂ : Equiv.Perm (Fin n)) (i j : Fin n),   Iff (SmithConjecture35.AdjStep (SmithConjecture35.directSum π₁ π₂) (Fin.natAdd m i) (Fin.natAdd m j))     (SmithConjecture35.AdjStep π₂ i j)",
+      "SmithConjecture35.no_adjStep_cross_of_left_indec": "∀ {m n : Nat} {π₁ : Equiv.Perm (Fin m)},   SmithConjecture35.IsSumIndecomposable π₁ →     instLENat.le 2 m →       ∀ (π₂ : Equiv.Perm (Fin n)) (x y : Fin (instHAdd.hAdd m n)),         SmithConjecture35.AdjStep (SmithConjecture35.directSum π₁ π₂) x y →           Iff (instLTNat.lt x.val m) (instLTNat.lt y.val m)",
+      "SmithConjecture35.no_adjStep_cross_of_right_indec": "∀ {m n : Nat} (π₁ : Equiv.Perm (Fin m)) {π₂ : Equiv.Perm (Fin n)},   SmithConjecture35.IsSumIndecomposable π₂ →     instLENat.le 2 n →       ∀ (x y : Fin (instHAdd.hAdd m n)),         SmithConjecture35.AdjStep (SmithConjecture35.directSum π₁ π₂) x y →           Iff (instLTNat.lt x.val m) (instLTNat.lt y.val m)",
+      "SmithConjecture35.rightmost_embed_left": "∀ {k m n : Nat} {σ : Equiv.Perm (Fin k)} {π₁ : Equiv.Perm (Fin m)} {π₂ : Equiv.Perm (Fin n)},   (∀ (x y : Fin (instHAdd.hAdd m n)),       SmithConjecture35.AdjStep (SmithConjecture35.directSum π₁ π₂) x y →         Iff (instLTNat.lt x.val m) (instLTNat.lt y.val m)) →     ∀ {S : Finset (Fin m)},       SmithConjecture35.IsRightmostSupport σ π₁ S →         SmithConjecture35.IsRightmostSupport σ (SmithConjecture35.directSum π₁ π₂)           (Finset.map { toFun := Fin.castAdd n, inj' := ⋯ } S)",
+      "SmithConjecture35.rightmost_embed_right": "∀ {k m n : Nat} {σ : Equiv.Perm (Fin k)} {π₁ : Equiv.Perm (Fin m)} {π₂ : Equiv.Perm (Fin n)},   (∀ (x y : Fin (instHAdd.hAdd m n)),       SmithConjecture35.AdjStep (SmithConjecture35.directSum π₁ π₂) x y →         Iff (instLTNat.lt x.val m) (instLTNat.lt y.val m)) →     ∀ {S : Finset (Fin n)},       SmithConjecture35.IsRightmostSupport σ π₂ S →         SmithConjecture35.IsRightmostSupport σ (SmithConjecture35.directSum π₁ π₂)           (Finset.map { toFun := Fin.natAdd m, inj' := ⋯ } S)",
+      "SmithConjecture35.rightmost_concat": "∀ {k₁ k₂ m n : Nat} {σ₁ : Equiv.Perm (Fin k₁)} {σ₂ : Equiv.Perm (Fin k₂)} {π₁ : Equiv.Perm (Fin m)}   {π₂ : Equiv.Perm (Fin n)},   (∀ (x y : Fin (instHAdd.hAdd m n)),       SmithConjecture35.AdjStep (SmithConjecture35.directSum π₁ π₂) x y →         Iff (instLTNat.lt x.val m) (instLTNat.lt y.val m)) →     ∀ {S₁ : Finset (Fin m)} {S₂ : Finset (Fin n)},       SmithConjecture35.IsRightmostSupport σ₁ π₁ S₁ →         SmithConjecture35.IsRightmostSupport σ₂ π₂ S₂ →           SmithConjecture35.IsRightmostSupport (SmithConjecture35.directSum σ₁ σ₂) (SmithConjecture35.directSum π₁ π₂)             (Finset.instUnion.union (Finset.map { toFun := Fin.castAdd n, inj' := ⋯ } S₁)               (Finset.map { toFun := Fin.natAdd m, inj' := ⋯ } S₂))",
+      "SmithConjecture35.rightmost_self": "∀ {n : Nat} (π : Equiv.Perm (Fin n)), SmithConjecture35.IsRightmostSupport π π Finset.univ",
+      "SmithConjecture35.restrict_rightmost_left": "∀ {k m n : Nat} {σ : Equiv.Perm (Fin k)} {π₁ : Equiv.Perm (Fin m)} {π₂ : Equiv.Perm (Fin n)}   {S : Finset (Fin (instHAdd.hAdd m n))},   (∀ (x y : Fin (instHAdd.hAdd m n)),       SmithConjecture35.AdjStep (SmithConjecture35.directSum π₁ π₂) x y →         SetLike.instMembership.mem S x → SetLike.instMembership.mem S y) →     ∀ {f : Fin k → Fin (instHAdd.hAdd m n)},       (∀ (a b : Fin k), instLTFin.lt a b → instLTFin.lt (f a) (f b)) →         (∀ (a b : Fin k),             Iff (instLTFin.lt (EquivLike.toFunLike.coe σ a) (EquivLike.toFunLike.coe σ b))               (instLTFin.lt (EquivLike.toFunLike.coe (SmithConjecture35.directSum π₁ π₂) (f a))                 (EquivLike.toFunLike.coe (SmithConjecture35.directSum π₁ π₂) (f b)))) →           (∀ (x : Fin (instHAdd.hAdd m n)),               instLTNat.lt x.val m → Iff (SetLike.instMembership.mem S x) (Exists fun a => Eq (f a) x)) →             ∀ (hfl : ∀ (a : Fin k), instLTNat.lt (f a).val m),               SmithConjecture35.IsRightmostSupport σ π₁ (Finset.image (fun a => ⟨(f a).val, ⋯⟩) Finset.univ)",
+      "SmithConjecture35.restrict_rightmost_right": "∀ {k m n : Nat} {σ : Equiv.Perm (Fin k)} {π₁ : Equiv.Perm (Fin m)} {π₂ : Equiv.Perm (Fin n)}   {S : Finset (Fin (instHAdd.hAdd m n))},   (∀ (x y : Fin (instHAdd.hAdd m n)),       SmithConjecture35.AdjStep (SmithConjecture35.directSum π₁ π₂) x y →         SetLike.instMembership.mem S x → SetLike.instMembership.mem S y) →     ∀ {f : Fin k → Fin (instHAdd.hAdd m n)},       (∀ (a b : Fin k), instLTFin.lt a b → instLTFin.lt (f a) (f b)) →         (∀ (a b : Fin k),             Iff (instLTFin.lt (EquivLike.toFunLike.coe σ a) (EquivLike.toFunLike.coe σ b))               (instLTFin.lt (EquivLike.toFunLike.coe (SmithConjecture35.directSum π₁ π₂) (f a))                 (EquivLike.toFunLike.coe (SmithConjecture35.directSum π₁ π₂) (f b)))) →           (∀ (x : Fin (instHAdd.hAdd m n)),               instLENat.le m x.val → Iff (SetLike.instMembership.mem S x) (Exists fun a => Eq (f a) x)) →             ∀ (hfr : ∀ (a : Fin k), instLENat.le m (f a).val),               SmithConjecture35.IsRightmostSupport σ π₂                 (Finset.image (fun a => ⟨instHSub.hSub (f a).val m, ⋯⟩) Finset.univ)",
+      "SmithConjecture35.fits_one_block": "∀ {l b t : Nat} {lam : Equiv.Perm (Fin l)},   SmithConjecture35.IsSumIndecomposable lam →     instLENat.le 2 l →       ∀ (β : Equiv.Perm (Fin b)) (π : Equiv.Perm (Fin t)) (s : Fin (instHAdd.hAdd l t) → Bool),         Iff           (SmithConjecture35.Abstract.Fits             (SmithConjecture35.permFam (SmithConjecture35.directSum lam β) (SmithConjecture35.directSum lam π)) s)           (SmithConjecture35.Abstract.Fits             (SmithConjecture35.Abstract.plain (Fin l) (SmithConjecture35.permFam β π)               (SmithConjecture35.permFam (SmithConjecture35.directSum lam β) π))             (Function.comp s (EquivLike.toFunLike.coe finSumFinEquiv)))",
+      "SmithConjecture35.fits_inner_block": "∀ {a l b t : Nat} {α : Equiv.Perm (Fin a)},   SmithConjecture35.IsSumIndecomposable α →     ∀ {lam : Equiv.Perm (Fin l)},       SmithConjecture35.IsSumIndecomposable lam →         instLENat.le 2 l →           ∀ (β : Equiv.Perm (Fin b)) (π : Equiv.Perm (Fin t)) (s : Fin (instHAdd.hAdd l t) → Bool),             Iff               (SmithConjecture35.Abstract.Fits                 (SmithConjecture35.permFam (SmithConjecture35.directSum α (SmithConjecture35.directSum lam β))                   (SmithConjecture35.directSum lam π))                 s)               (SmithConjecture35.Abstract.Fits                 (SmithConjecture35.Abstract.either                   (SmithConjecture35.Abstract.join (SmithConjecture35.permFam α lam)                     (SmithConjecture35.permFam (SmithConjecture35.directSum lam β) π))                   (SmithConjecture35.Abstract.join (SmithConjecture35.Abstract.skip (Fin l))                     (SmithConjecture35.permFam (SmithConjecture35.directSum α (SmithConjecture35.directSum lam β)) π)))                 (Function.comp s (EquivLike.toFunLike.coe finSumFinEquiv)))",
+      "SmithConjecture35.fits_two_block": "∀ {a l b t : Nat} {α : Equiv.Perm (Fin a)},   SmithConjecture35.IsSumIndecomposable α →     ∀ {lam : Equiv.Perm (Fin l)},       SmithConjecture35.IsSumIndecomposable lam →         instLENat.le 2 l →           ∀ (β : Equiv.Perm (Fin b)) (π : Equiv.Perm (Fin t)) (s : Fin (instHAdd.hAdd a (instHAdd.hAdd l t)) → Bool),             Iff               (SmithConjecture35.Abstract.Fits                 (SmithConjecture35.permFam (SmithConjecture35.directSum α (SmithConjecture35.directSum lam β))                   (SmithConjecture35.directSum α (SmithConjecture35.directSum lam π)))                 s)               (SmithConjecture35.Abstract.Fits                 (SmithConjecture35.Abstract.padded (Fin a) (SmithConjecture35.permFam α lam)                   (SmithConjecture35.permFam β π) (SmithConjecture35.permFam (SmithConjecture35.directSum lam β) π)                   (SmithConjecture35.permFam (SmithConjecture35.directSum α (SmithConjecture35.directSum lam β)) π))                 (Function.comp s                   (EquivLike.toFunLike.coe (((Equiv.refl (Fin a)).sumCongr finSumFinEquiv).trans finSumFinEquiv))))",
+      "SmithConjecture35.fits_singleton_prefix": "∀ {a m n : Nat} {α : Equiv.Perm (Fin a)},   SmithConjecture35.IsSumIndecomposable α →     instLENat.le 2 a →       ∀ (s : Fin (instHAdd.hAdd a (instHMul.hMul 1 n)) → Bool),         Iff           (SmithConjecture35.Abstract.Fits             (SmithConjecture35.permFam               (SmithConjecture35.directSum α (SmithConjecture35.permPow (Equiv.refl (Fin 1)) m))               (SmithConjecture35.directSum α (SmithConjecture35.permPow (Equiv.refl (Fin 1)) n)))             s)           (SmithConjecture35.Abstract.Fits             (SmithConjecture35.Abstract.join (SmithConjecture35.Abstract.allPos (Fin a))               (SmithConjecture35.permFam (SmithConjecture35.permPow (Equiv.refl (Fin 1)) m)                 (SmithConjecture35.permPow (Equiv.refl (Fin 1)) n)))             (Function.comp s (EquivLike.toFunLike.coe finSumFinEquiv)))",
+      "SmithConjecture35.permPow_succ_left_eq": "∀ {l : Nat} (lam : Equiv.Perm (Fin l)) (k : Nat) (i : Fin (instHMul.hMul l (instHAdd.hAdd k 1))),   Eq (EquivLike.toFunLike.coe (SmithConjecture35.permPow lam (instHAdd.hAdd k 1)) i).val     (EquivLike.toFunLike.coe (SmithConjecture35.directSum lam (SmithConjecture35.permPow lam k)) (Fin.cast ⋯ i)).val",
+      "SmithConjecture35.position_avoidance_dual": "∀ {k n : Nat} (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)),   Eq (SmithConjecture35.permEZ σ π)     ((Finset.filter           (fun U =>             ∀ (S : Finset (Fin n)),               SetLike.instMembership.mem (SmithConjecture35.rightmostSupports σ π) S →                 Not (Finset.instPartialOrder.le S U))           Finset.univ.powerset).sum       fun U => instHPow.hPow (-1) (Finset.instSDiff.sdiff Finset.univ U).card)",
+      "SmithConjecture35.isSumIndecomposable_iff_no_directSum": "∀ {n : Nat} (π : Equiv.Perm (Fin n)),   Iff (SmithConjecture35.IsSumIndecomposable π)     (And (instLTNat.lt 0 n)       (Not         (Exists fun m =>           Exists fun k =>             Exists fun h =>               Exists fun σ =>                 Exists fun τ =>                   And (instLTNat.lt 0 m)                     (And (instLTNat.lt 0 k)                       (∀ (i : Fin (instHAdd.hAdd m k)),                         Eq (EquivLike.toFunLike.coe π (Fin.cast h i)).val                           (EquivLike.toFunLike.coe (SmithConjecture35.directSum σ τ) i).val)))))",
+      "SmithConjecture35.permEZ_one_block_rec": "∀ {l b t : Nat} (lam : Equiv.Perm (Fin l)) (β : Equiv.Perm (Fin b)) (π : Equiv.Perm (Fin t)),   SmithConjecture35.IsSumIndecomposable lam →     instLENat.le 2 l →       Eq (SmithConjecture35.permEZ (SmithConjecture35.directSum lam β) (SmithConjecture35.directSum lam π))         (instHSub.hSub (SmithConjecture35.permEZ β π) (SmithConjecture35.permEZ (SmithConjecture35.directSum lam β) π))",
+      "SmithConjecture35.permEZ_inner_rec": "∀ {a l b t : Nat} (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (β : Equiv.Perm (Fin b)) (π : Equiv.Perm (Fin t)),   SmithConjecture35.IsSumIndecomposable α →     SmithConjecture35.IsSumIndecomposable lam →       instLENat.le 2 l →         Eq           (SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.directSum lam β))             (SmithConjecture35.directSum lam π))           (instHMul.hMul (SmithConjecture35.permEZ α lam)             (instHSub.hSub               (SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.directSum lam β)) π)               (SmithConjecture35.permEZ (SmithConjecture35.directSum lam β) π)))",
+      "SmithConjecture35.two_block_cancellation": "∀ {a l b t : Nat} (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (β : Equiv.Perm (Fin b)) (π : Equiv.Perm (Fin t)),   SmithConjecture35.IsSumIndecomposable α →     SmithConjecture35.IsSumIndecomposable lam →       instLENat.le 2 l →         Eq           (instHSub.hSub             (SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.directSum lam β))               (SmithConjecture35.directSum α (SmithConjecture35.directSum lam π)))             (SmithConjecture35.permEZ (SmithConjecture35.directSum lam β) (SmithConjecture35.directSum lam π)))           (instHMul.hMul (SmithConjecture35.permEZ α lam)             (instHSub.hSub (SmithConjecture35.permEZ (SmithConjecture35.directSum lam β) π)               (SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.directSum lam β)) π)))",
+      "SmithConjecture35.permEZ_pow_succ_pow_succ": "∀ {l : Nat} (lam : Equiv.Perm (Fin l)) (m n : Nat),   Eq     (SmithConjecture35.permEZ (SmithConjecture35.permPow lam (instHAdd.hAdd m 1))       (SmithConjecture35.permPow lam (instHAdd.hAdd n 1)))     (SmithConjecture35.permEZ (SmithConjecture35.directSum lam (SmithConjecture35.permPow lam m))       (SmithConjecture35.directSum lam (SmithConjecture35.permPow lam n)))",
+      "SmithConjecture35.permEZ_prefix_pow_succ": "∀ {a l : Nat} (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (m n : Nat),   Eq     (SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.permPow lam (instHAdd.hAdd m 1)))       (SmithConjecture35.directSum α (SmithConjecture35.permPow lam (instHAdd.hAdd n 1))))     (SmithConjecture35.permEZ       (SmithConjecture35.directSum α (SmithConjecture35.directSum lam (SmithConjecture35.permPow lam m)))       (SmithConjecture35.directSum α (SmithConjecture35.directSum lam (SmithConjecture35.permPow lam n))))",
+      "SmithConjecture35.permEZ_inner_pow_succ": "∀ {a l : Nat} (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (m n : Nat),   Eq     (SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.permPow lam (instHAdd.hAdd m 1)))       (SmithConjecture35.permPow lam (instHAdd.hAdd n 1)))     (SmithConjecture35.permEZ       (SmithConjecture35.directSum α (SmithConjecture35.directSum lam (SmithConjecture35.permPow lam m)))       (SmithConjecture35.directSum lam (SmithConjecture35.permPow lam n)))",
+      "SmithConjecture35.smith_conjecture_35": "∀ {a l : Nat} (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)),   SmithConjecture35.IsSumIndecomposable α →     SmithConjecture35.IsSumIndecomposable lam →       Eq (SmithConjecture35.permEZ α lam) 0 →         ∀ (m n : Nat),           instLENat.le 1 m →             instLENat.le 1 n →               Eq                 (SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.permPow lam m))                   (SmithConjecture35.directSum α (SmithConjecture35.permPow lam n)))                 (SmithConjecture35.permEZ (SmithConjecture35.permPow lam m) (SmithConjecture35.permPow lam n))",
+      "SmithConjecture35.smith_prop_32": "∀ {l : Nat} (lam : Equiv.Perm (Fin l)),   SmithConjecture35.IsSumIndecomposable lam →     instLENat.le 2 l →       ∀ (m n : Nat),         instLENat.le 1 m →           instLENat.le m n →             Eq (SmithConjecture35.permEZ (SmithConjecture35.permPow lam m) (SmithConjecture35.permPow lam n))               (instHMul.hMul (instHPow.hPow (-1) (instHAdd.hAdd (instHSub.hSub n m) 1))                 ((instHSub.hSub n 1).choose (instHSub.hSub m 1)).cast)",
+      "SmithConjecture35.permEZ_inner_power_sum": "∀ {a l : Nat} (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)),   SmithConjecture35.IsSumIndecomposable α →     SmithConjecture35.IsSumIndecomposable lam →       instLENat.le 2 l →         ∀ (m n : Nat),           instLENat.le 1 m →             instLENat.le m n →               Eq                 (SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.permPow lam m))                   (SmithConjecture35.permPow lam n))                 (Int.instNegInt.neg                   ((Finset.range (instHSub.hSub n m)).sum fun k =>                     instHMul.hMul (instHPow.hPow (SmithConjecture35.permEZ α lam) (instHAdd.hAdd k 1))                       (SmithConjecture35.permEZ (SmithConjecture35.permPow lam m)                         (SmithConjecture35.permPow lam (instHSub.hSub (instHSub.hSub n 1) k)))))",
+      "SmithConjecture35.permEZ_power_polynomial": "∀ {a l : Nat} (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)),   SmithConjecture35.IsSumIndecomposable α →     SmithConjecture35.IsSumIndecomposable lam →       instLENat.le 2 l →         ∀ (m n : Nat),           instLENat.le 1 m →             instLENat.le m n →               Eq                 (SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.permPow lam m))                   (SmithConjecture35.directSum α (SmithConjecture35.permPow lam n)))                 ((Finset.range (instHAdd.hAdd (instHSub.hSub n m) 1)).sum fun k =>                   instHMul.hMul                     (instHMul.hMul (instHPow.hPow (-1) (instHSub.hSub (instHAdd.hAdd (instHSub.hSub n m) 1) k))                       ((instHSub.hSub (instHSub.hSub n 1) k).choose (instHSub.hSub m 1)).cast)                     (instHPow.hPow (SmithConjecture35.permEZ α lam) k))"
+    },
+    "verify_axiom_queries_count": 74,
+    "trusted_definition_surface": [
+      "SmithConjecture35.Abstract.EZ (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.Fam (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.Fam.Idx (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.Fam.fin (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.Fam.mk (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.Fam.pos (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.Fits (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.allPos (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.alt (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.either (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.full (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.ind (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.join (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.nonePos (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.padded (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.plain (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.skip (SmithConjecture35.Abstract)",
+      "SmithConjecture35.Abstract.wt (SmithConjecture35.Abstract)",
+      "SmithConjecture35.AdjStep (SmithConjecture35.Defs)",
+      "SmithConjecture35.IsRightmostSupport (SmithConjecture35.Defs)",
+      "SmithConjecture35.IsSumIndecomposable (SmithConjecture35.Defs)",
+      "SmithConjecture35.directSum (SmithConjecture35.Defs)",
+      "SmithConjecture35.isSumIndecomposable_last_ne_last._proof_2 (SmithConjecture35.PermPoset)",
+      "SmithConjecture35.isSumIndecomposable_zero_ne_zero._proof_2 (SmithConjecture35.PermPoset)",
+      "SmithConjecture35.permEZ (SmithConjecture35.Defs)",
+      "SmithConjecture35.permFam (SmithConjecture35.PermPoset)",
+      "SmithConjecture35.permPow (SmithConjecture35.Defs)",
+      "SmithConjecture35.permPow._f (SmithConjecture35.Defs)",
+      "SmithConjecture35.permPow.match_1 (SmithConjecture35.Defs)",
+      "SmithConjecture35.permPow_succ_left_eq._proof_1 (SmithConjecture35.PermPoset)",
+      "SmithConjecture35.restrict_rightmost_right._proof_2 (SmithConjecture35.PermPoset)",
+      "SmithConjecture35.rightmostSupports (SmithConjecture35.Defs)",
+      "SmithConjecture35.rightmost_embed_left._proof_1 (SmithConjecture35.PermPoset)",
+      "SmithConjecture35.rightmost_embed_right._proof_1 (SmithConjecture35.PermPoset)"
+    ],
+    "custom_definition_count": 34,
+    "spec_comparator_checked": 15,
+    "spec_comparator_theorems_checked": 6,
+    "spec_comparator_definitions_checked": 9,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "SmithConjecture35.two_block_cancellation": "∀ {a l b t : ℕ} (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (β : Equiv.Perm (Fin b)) (π : Equiv.Perm (Fin t)), SmithConjecture35.IsSumIndecomposable α → SmithConjecture35.IsSumIndecomposable lam → 2 ≤ l → SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.directSum lam β)) (SmithConjecture35.directSum α (SmithConjecture35.directSum lam π)) - SmithConjecture35.permEZ (SmithConjecture35.directSum lam β) (SmithConjecture35.directSum lam π) = SmithConjecture35.permEZ α lam * (SmithConjecture35.permEZ (SmithConjecture35.directSum lam β) π - SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.directSum lam β)) π)",
+      "SmithConjecture35.smith_conjecture_35": "∀ {a l : ℕ} (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)), SmithConjecture35.IsSumIndecomposable α → SmithConjecture35.IsSumIndecomposable lam → SmithConjecture35.permEZ α lam = 0 → ∀ (m n : ℕ), 1 ≤ m → 1 ≤ n → SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.permPow lam m)) (SmithConjecture35.directSum α (SmithConjecture35.permPow lam n)) = SmithConjecture35.permEZ (SmithConjecture35.permPow lam m) (SmithConjecture35.permPow lam n)",
+      "SmithConjecture35.permEZ_power_polynomial": "∀ {a l : ℕ} (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)), SmithConjecture35.IsSumIndecomposable α → SmithConjecture35.IsSumIndecomposable lam → 2 ≤ l → ∀ (m n : ℕ), 1 ≤ m → m ≤ n → SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.permPow lam m)) (SmithConjecture35.directSum α (SmithConjecture35.permPow lam n)) = ∑ k ∈ Finset.range (n - m + 1), (-1) ^ (n - m + 1 - k) * ↑((n - 1 - k).choose (m - 1)) * SmithConjecture35.permEZ α lam ^ k",
+      "SmithConjecture35.smith_prop_32": "∀ {l : ℕ} (lam : Equiv.Perm (Fin l)), SmithConjecture35.IsSumIndecomposable lam → 2 ≤ l → ∀ (m n : ℕ), 1 ≤ m → m ≤ n → SmithConjecture35.permEZ (SmithConjecture35.permPow lam m) (SmithConjecture35.permPow lam n) = (-1) ^ (n - m + 1) * ↑((n - 1).choose (m - 1))",
+      "SmithConjecture35.position_avoidance_dual": "∀ {k n : ℕ} (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)), SmithConjecture35.permEZ σ π = ∑ U ∈ Finset.univ.powerset with ∀ S ∈ SmithConjecture35.rightmostSupports σ π, ¬S ⊆ U, (-1) ^ (Finset.univ \\ U).card",
+      "SmithConjecture35.isSumIndecomposable_iff_no_directSum": "∀ {n : ℕ} (π : Equiv.Perm (Fin n)), SmithConjecture35.IsSumIndecomposable π ↔ 0 < n ∧ ¬∃ (m : ℕ) (k : ℕ) (h : m + k = n) (σ : Equiv.Perm (Fin m)) (τ : Equiv.Perm (Fin k)), 0 < m ∧ 0 < k ∧ ∀ (i : Fin (m + k)), ↑(π (Fin.cast h i)) = ↑((SmithConjecture35.directSum σ τ) i)"
+    },
+    "statement_sha256": {
+      "SmithConjecture35.two_block_cancellation": "d97fc4f97d14aca885f5a38127f9dae21127a10f516569d184c8236a5bd8bfa2",
+      "SmithConjecture35.smith_conjecture_35": "e4fbedb61bb847057f001dd33dcc5c9c0b1fcb3c6de4b4a832522b62c8501871",
+      "SmithConjecture35.permEZ_power_polynomial": "c822fe60e7e898985c3ca6c6b0422469e441f5d6ea454a7418238b696f3db741",
+      "SmithConjecture35.smith_prop_32": "7a77398f22b1e33142e82bf15aa00deebf05cceb5af134e4c0380a2264047ebe",
+      "SmithConjecture35.position_avoidance_dual": "4365f7516506a5deed63442abded348ee2940341988d3137c867132640acf487",
+      "SmithConjecture35.isSumIndecomposable_iff_no_directSum": "180066e4c00f67a6eb9d99a6a305751abd714cbc38cd9203c3832306184c41ce"
+    },
+    "binders": {
+      "SmithConjecture35.two_block_cancellation": 11,
+      "SmithConjecture35.smith_conjecture_35": 11,
+      "SmithConjecture35.permEZ_power_polynomial": 11,
+      "SmithConjecture35.smith_prop_32": 8,
+      "SmithConjecture35.position_avoidance_dual": 4,
+      "SmithConjecture35.isSumIndecomposable_iff_no_directSum": 2
+    },
+    "witness_coverage": {
+      "SmithConjecture35.two_block_cancellation": "required",
+      "SmithConjecture35.smith_conjecture_35": "required",
+      "SmithConjecture35.permEZ_power_polynomial": "required",
+      "SmithConjecture35.smith_prop_32": "required",
+      "SmithConjecture35.position_avoidance_dual": "inapplicable",
+      "SmithConjecture35.isSumIndecomposable_iff_no_directSum": "inapplicable"
+    },
+    "nonvacuity": {
+      "SmithConjecture35.two_block_cancellation": "∃ (a : ℕ) (l : ℕ) (b : ℕ) (t : ℕ) (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (β : Equiv.Perm (Fin b)) (π : Equiv.Perm (Fin t)) (_ : SmithConjecture35.IsSumIndecomposable α) (_ : SmithConjecture35.IsSumIndecomposable lam) (_ : 2 ≤ l), True",
+      "SmithConjecture35.smith_conjecture_35": "∃ (a : ℕ) (l : ℕ) (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (_ : SmithConjecture35.IsSumIndecomposable α) (_ : SmithConjecture35.IsSumIndecomposable lam) (_ : SmithConjecture35.permEZ α lam = 0) (m : ℕ) (n : ℕ) (_ : 1 ≤ m) (_ : 1 ≤ n), True",
+      "SmithConjecture35.permEZ_power_polynomial": "∃ (a : ℕ) (l : ℕ) (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (_ : SmithConjecture35.IsSumIndecomposable α) (_ : SmithConjecture35.IsSumIndecomposable lam) (_ : 2 ≤ l) (m : ℕ) (n : ℕ) (_ : 1 ≤ m) (_ : m ≤ n), True",
+      "SmithConjecture35.smith_prop_32": "∃ (l : ℕ) (lam : Equiv.Perm (Fin l)) (_ : SmithConjecture35.IsSumIndecomposable lam) (_ : 2 ≤ l) (m : ℕ) (n : ℕ) (_ : 1 ≤ m) (_ : m ≤ n), True",
+      "SmithConjecture35.position_avoidance_dual": "∃ (k : ℕ) (n : ℕ) (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)), True",
+      "SmithConjecture35.isSumIndecomposable_iff_no_directSum": "∃ (n : ℕ) (π : Equiv.Perm (Fin n)), True"
+    },
+    "witnesses": {
+      "SmithConjecture35.isSumIndecomposable_iff_no_directSum": [],
+      "SmithConjecture35.permEZ_power_polynomial": [
+        "SmithConjecture35.Sanity.witness_permEZ_power_polynomial"
+      ],
+      "SmithConjecture35.position_avoidance_dual": [],
+      "SmithConjecture35.smith_conjecture_35": [
+        "SmithConjecture35.Sanity.witness_smith_conjecture_35"
+      ],
+      "SmithConjecture35.smith_prop_32": [
+        "SmithConjecture35.Sanity.witness_smith_prop_32"
+      ],
+      "SmithConjecture35.two_block_cancellation": [
+        "SmithConjecture35.Sanity.witness_two_block_cancellation"
+      ]
+    },
+    "surface": [
+      "SmithConjecture35.directSum",
+      "SmithConjecture35.permEZ",
+      "SmithConjecture35.rightmostSupports",
+      "SmithConjecture35.IsRightmostSupport",
+      "SmithConjecture35.AdjStep",
+      "SmithConjecture35.IsSumIndecomposable",
+      "SmithConjecture35.permPow"
+    ],
+    "domain_model_surface": [
+      "SmithConjecture35.directSum",
+      "SmithConjecture35.permEZ",
+      "SmithConjecture35.rightmostSupports",
+      "SmithConjecture35.IsRightmostSupport",
+      "SmithConjecture35.AdjStep",
+      "SmithConjecture35.IsSumIndecomposable",
+      "SmithConjecture35.permPow"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SmithConjecture35.permEZ_power_polynomial",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SmithConjecture35.smith_prop_32",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.permEZ",
+          "SmithConjecture35.Sanity.perm21",
+          "SmithConjecture35.Sanity.perm2413"
+        ],
+        "name": "SmithConjecture35.Sanity.sanity_permEZ_pos",
+        "statement": "SmithConjecture35.permEZ SmithConjecture35.Sanity.perm21 SmithConjecture35.Sanity.perm2413 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.rightmostSupports",
+          "SmithConjecture35.Sanity.perm21",
+          "SmithConjecture35.Sanity.perm2413"
+        ],
+        "name": "SmithConjecture35.Sanity.sanity_rightmostSupports_pos",
+        "statement": "{0, 2} ∈ SmithConjecture35.rightmostSupports SmithConjecture35.Sanity.perm21 SmithConjecture35.Sanity.perm2413"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.permEZ",
+          "SmithConjecture35.Sanity.perm21",
+          "SmithConjecture35.Sanity.perm2413"
+        ],
+        "name": "SmithConjecture35.Sanity.permEZ_perm21_perm2413",
+        "statement": "SmithConjecture35.permEZ SmithConjecture35.Sanity.perm21 SmithConjecture35.Sanity.perm2413 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SmithConjecture35.permEZ",
+          "SmithConjecture35.Sanity.perm1"
+        ],
+        "name": "SmithConjecture35.Sanity.sanity_permEZ_neg",
+        "statement": "SmithConjecture35.permEZ SmithConjecture35.Sanity.perm1 SmithConjecture35.Sanity.perm1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.IsSumIndecomposable",
+          "SmithConjecture35.Sanity.perm2413"
+        ],
+        "name": "SmithConjecture35.Sanity.perm2413_indec",
+        "statement": "SmithConjecture35.IsSumIndecomposable SmithConjecture35.Sanity.perm2413"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.IsSumIndecomposable"
+        ],
+        "name": "SmithConjecture35.Sanity.witness_two_block_cancellation",
+        "statement": "∃ (a : ℕ) (l : ℕ) (b : ℕ) (t : ℕ) (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (_β : Equiv.Perm (Fin b)) (_π : Equiv.Perm (Fin t)) (_ : SmithConjecture35.IsSumIndecomposable α) (_ : SmithConjecture35.IsSumIndecomposable lam) (_ : 2 ≤ l), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.permPow",
+          "SmithConjecture35.Sanity.perm1"
+        ],
+        "name": "SmithConjecture35.Sanity.sanity_permPow_pos",
+        "statement": "SmithConjecture35.permPow SmithConjecture35.Sanity.perm1 2 = Equiv.refl (Fin 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.AdjStep",
+          "SmithConjecture35.Sanity.perm21"
+        ],
+        "name": "SmithConjecture35.Sanity.sanity_adjStep_pos",
+        "statement": "SmithConjecture35.AdjStep SmithConjecture35.Sanity.perm21 0 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SmithConjecture35.directSum",
+          "SmithConjecture35.Sanity.perm1",
+          "SmithConjecture35.Sanity.perm21"
+        ],
+        "name": "SmithConjecture35.Sanity.sanity_directSum_neg",
+        "statement": "SmithConjecture35.directSum SmithConjecture35.Sanity.perm1 SmithConjecture35.Sanity.perm1 ≠ SmithConjecture35.Sanity.perm21"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.rightmostSupports",
+          "SmithConjecture35.Sanity.perm21",
+          "SmithConjecture35.Sanity.perm2413"
+        ],
+        "name": "SmithConjecture35.Sanity.rightmostSupports_perm21_perm2413",
+        "statement": "SmithConjecture35.rightmostSupports SmithConjecture35.Sanity.perm21 SmithConjecture35.Sanity.perm2413 = {{0, 2}, {1, 2}, {1, 3}}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.IsSumIndecomposable"
+        ],
+        "name": "SmithConjecture35.Sanity.witness_permEZ_power_polynomial",
+        "statement": "∃ (a : ℕ) (l : ℕ) (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (_ : SmithConjecture35.IsSumIndecomposable α) (_ : SmithConjecture35.IsSumIndecomposable lam) (_ : 2 ≤ l) (m : ℕ) (n : ℕ) (_ : 1 ≤ m) (_ : m ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SmithConjecture35.AdjStep",
+          "SmithConjecture35.Sanity.perm2413"
+        ],
+        "name": "SmithConjecture35.Sanity.perm2413_no_adj",
+        "statement": "∀ (i j : Fin 4), ¬SmithConjecture35.AdjStep SmithConjecture35.Sanity.perm2413 i j"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SmithConjecture35.IsSumIndecomposable"
+        ],
+        "name": "SmithConjecture35.Sanity.sanity_isSumIndecomposable_neg",
+        "statement": "¬SmithConjecture35.IsSumIndecomposable (Equiv.refl (Fin 2))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SmithConjecture35.AdjStep",
+          "SmithConjecture35.Sanity.perm2413"
+        ],
+        "name": "SmithConjecture35.Sanity.sanity_adjStep_neg",
+        "statement": "¬SmithConjecture35.AdjStep SmithConjecture35.Sanity.perm2413 0 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.IsRightmostSupport",
+          "SmithConjecture35.Sanity.perm1"
+        ],
+        "name": "SmithConjecture35.Sanity.sanity_isRightmostSupport_pos",
+        "statement": "SmithConjecture35.IsRightmostSupport SmithConjecture35.Sanity.perm1 (Equiv.refl (Fin 2)) {1}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SmithConjecture35.IsRightmostSupport",
+          "SmithConjecture35.Sanity.perm1"
+        ],
+        "name": "SmithConjecture35.Sanity.sanity_isRightmostSupport_neg",
+        "statement": "¬SmithConjecture35.IsRightmostSupport SmithConjecture35.Sanity.perm1 (Equiv.refl (Fin 2)) {0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SmithConjecture35.permPow",
+          "SmithConjecture35.Sanity.perm1",
+          "SmithConjecture35.Sanity.perm21"
+        ],
+        "name": "SmithConjecture35.Sanity.sanity_permPow_neg",
+        "statement": "SmithConjecture35.permPow SmithConjecture35.Sanity.perm1 2 ≠ SmithConjecture35.Sanity.perm21"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SmithConjecture35.Sanity.witness_isSumIndecomposable_iff_no_directSum",
+        "statement": "∃ (n : ℕ) (_π : Equiv.Perm (Fin n)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SmithConjecture35.rightmostSupports",
+          "SmithConjecture35.Sanity.perm21",
+          "SmithConjecture35.Sanity.perm2413"
+        ],
+        "name": "SmithConjecture35.Sanity.sanity_rightmostSupports_neg",
+        "statement": "{0, 1} ∉ SmithConjecture35.rightmostSupports SmithConjecture35.Sanity.perm21 SmithConjecture35.Sanity.perm2413"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.IsSumIndecomposable",
+          "SmithConjecture35.Sanity.perm21"
+        ],
+        "name": "SmithConjecture35.Sanity.perm21_indec",
+        "statement": "SmithConjecture35.IsSumIndecomposable SmithConjecture35.Sanity.perm21"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.IsSumIndecomposable",
+          "SmithConjecture35.permEZ"
+        ],
+        "name": "SmithConjecture35.Sanity.witness_smith_conjecture_35",
+        "statement": "∃ (a : ℕ) (l : ℕ) (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (_ : SmithConjecture35.IsSumIndecomposable α) (_ : SmithConjecture35.IsSumIndecomposable lam) (_ : SmithConjecture35.permEZ α lam = 0) (m : ℕ) (n : ℕ) (_ : 1 ≤ m) (_ : 1 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.directSum",
+          "SmithConjecture35.Sanity.perm1"
+        ],
+        "name": "SmithConjecture35.Sanity.sanity_directSum_pos",
+        "statement": "SmithConjecture35.directSum SmithConjecture35.Sanity.perm1 SmithConjecture35.Sanity.perm1 = Equiv.refl (Fin 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SmithConjecture35.Sanity.witness_position_avoidance_dual",
+        "statement": "∃ (k : ℕ) (n : ℕ) (_σ : Equiv.Perm (Fin k)) (_π : Equiv.Perm (Fin n)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.IsSumIndecomposable",
+          "SmithConjecture35.Sanity.perm21"
+        ],
+        "name": "SmithConjecture35.Sanity.sanity_isSumIndecomposable_pos",
+        "statement": "SmithConjecture35.IsSumIndecomposable SmithConjecture35.Sanity.perm21"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SmithConjecture35.IsSumIndecomposable"
+        ],
+        "name": "SmithConjecture35.Sanity.witness_smith_prop_32",
+        "statement": "∃ (l : ℕ) (lam : Equiv.Perm (Fin l)) (_ : SmithConjecture35.IsSumIndecomposable lam) (_ : 2 ≤ l) (m : ℕ) (n : ℕ) (_ : 1 ≤ m) (_ : m ≤ n), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "SmithConjecture35.Sanity.perm21_indec",
+        "SmithConjecture35.Sanity.perm2413_indec",
+        "SmithConjecture35.Sanity.permEZ_perm21_perm2413",
+        "SmithConjecture35.Sanity.rightmostSupports_perm21_perm2413",
+        "SmithConjecture35.Sanity.sanity_adjStep_pos",
+        "SmithConjecture35.Sanity.sanity_directSum_pos",
+        "SmithConjecture35.Sanity.sanity_isRightmostSupport_pos",
+        "SmithConjecture35.Sanity.sanity_isSumIndecomposable_pos",
+        "SmithConjecture35.Sanity.sanity_permEZ_pos",
+        "SmithConjecture35.Sanity.sanity_permPow_pos",
+        "SmithConjecture35.Sanity.sanity_rightmostSupports_pos"
+      ],
+      "negative": [
+        "SmithConjecture35.Sanity.perm2413_no_adj",
+        "SmithConjecture35.Sanity.sanity_adjStep_neg",
+        "SmithConjecture35.Sanity.sanity_directSum_neg",
+        "SmithConjecture35.Sanity.sanity_isRightmostSupport_neg",
+        "SmithConjecture35.Sanity.sanity_isSumIndecomposable_neg",
+        "SmithConjecture35.Sanity.sanity_permEZ_neg",
+        "SmithConjecture35.Sanity.sanity_permPow_neg",
+        "SmithConjecture35.Sanity.sanity_rightmostSupports_neg"
+      ]
+    }
+  }
+}

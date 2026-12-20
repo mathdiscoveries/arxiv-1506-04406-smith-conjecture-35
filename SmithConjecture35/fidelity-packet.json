@@ -1,0 +1,119 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "SmithConjecture35.AdjStep",
+      "type": "{n : ℕ} → Equiv.Perm (Fin n) → Fin n → Fin n → Prop",
+      "value": "fun {n : ℕ} (π : Equiv.Perm (Fin n)) (i j : Fin n) => ↑i + 1 = ↑j ∧ (↑(π i) + 1 = ↑(π j) ∨ ↑(π j) + 1 = ↑(π i))",
+      "value_typed": "fun {n : ℕ} (π : Equiv.Perm (Fin n)) (i j : Fin n) =>\n  (↑i : ℕ) + 1 = (↑j : ℕ) ∧\n    ((↑((π : Fin n → Fin n) i) : ℕ) + 1 = (↑((π : Fin n → Fin n) j) : ℕ) ∨\n      (↑((π : Fin n → Fin n) j) : ℕ) + 1 = (↑((π : Fin n → Fin n) i) : ℕ))"
+    },
+    {
+      "kind": "def",
+      "name": "SmithConjecture35.IsRightmostSupport",
+      "type": "{k n : ℕ} → Equiv.Perm (Fin k) → Equiv.Perm (Fin n) → Finset (Fin n) → Prop",
+      "value": "fun {k n : ℕ} (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)) (S : Finset (Fin n)) =>\n  (∃ (f : Fin k → Fin n),\n      (∀ (a b : Fin k), a < b → f a < f b) ∧\n        (∀ (a b : Fin k), σ a < σ b ↔ π (f a) < π (f b)) ∧ ∀ (x : Fin n), x ∈ S ↔ ∃ (a : Fin k), f a = x) ∧\n    ∀ (i j : Fin n), SmithConjecture35.AdjStep π i j → i ∈ S → j ∈ S",
+      "value_typed": "fun {k n : ℕ} (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)) (S : Finset (Fin n)) =>\n  (∃ (f : Fin k → Fin n),\n      (∀ (a b : Fin k), a < b → f a < f b) ∧\n        (∀ (a b : Fin k),\n            (σ : Fin k → Fin k) a < (σ : Fin k → Fin k) b ↔ (π : Fin n → Fin n) (f a) < (π : Fin n → Fin n) (f b)) ∧\n          ∀ (x : Fin n), x ∈ S ↔ ∃ (a : Fin k), f a = x) ∧\n    ∀ (i j : Fin n), SmithConjecture35.AdjStep π i j → i ∈ S → j ∈ S"
+    },
+    {
+      "kind": "def",
+      "name": "SmithConjecture35.IsSumIndecomposable",
+      "type": "{n : ℕ} → Equiv.Perm (Fin n) → Prop",
+      "value": "fun {n : ℕ} (π : Equiv.Perm (Fin n)) => 0 < n ∧ ∀ (r : ℕ), 0 < r → r < n → ∃ (i : Fin n), ↑i < r ∧ r ≤ ↑(π i)",
+      "value_typed": "fun {n : ℕ} (π : Equiv.Perm (Fin n)) =>\n  0 < n ∧ ∀ (r : ℕ), 0 < r → r < n → ∃ (i : Fin n), (↑i : ℕ) < r ∧ r ≤ (↑((π : Fin n → Fin n) i) : ℕ)"
+    },
+    {
+      "kind": "def",
+      "name": "SmithConjecture35.directSum",
+      "type": "{m n : ℕ} → Equiv.Perm (Fin m) → Equiv.Perm (Fin n) → Equiv.Perm (Fin (m + n))",
+      "value": "fun {m n : ℕ} (σ : Equiv.Perm (Fin m)) (τ : Equiv.Perm (Fin n)) =>\n  finSumFinEquiv.symm.trans ((Equiv.sumCongr σ τ).trans finSumFinEquiv)"
+    },
+    {
+      "kind": "def",
+      "name": "SmithConjecture35.permEZ",
+      "type": "{k n : ℕ} → Equiv.Perm (Fin k) → Equiv.Perm (Fin n) → ℤ",
+      "value": "fun {k n : ℕ} (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)) =>\n  ∑ C ∈ (SmithConjecture35.rightmostSupports σ π).powerset with ∀ (x : Fin n), ∃ S ∈ C, x ∈ S, (-1) ^ C.card"
+    },
+    {
+      "equations": [
+        {
+          "name": "SmithConjecture35.permPow.eq_1",
+          "statement": "∀ {l : ℕ} (π : Equiv.Perm (Fin l)), SmithConjecture35.permPow π 0 = Equiv.refl (Fin 0)"
+        },
+        {
+          "name": "SmithConjecture35.permPow.eq_2",
+          "statement": "∀ {l : ℕ} (π : Equiv.Perm (Fin l)) (k : ℕ), SmithConjecture35.permPow π k.succ = SmithConjecture35.directSum (SmithConjecture35.permPow π k) π"
+        }
+      ],
+      "kind": "def",
+      "name": "SmithConjecture35.permPow",
+      "type": "{l : ℕ} → Equiv.Perm (Fin l) → (k : ℕ) → Equiv.Perm (Fin (l * k))",
+      "value": "fun {l : ℕ} (π : Equiv.Perm (Fin l)) (x : ℕ) => Nat.brecOn x (SmithConjecture35.permPow._f π)"
+    },
+    {
+      "kind": "def",
+      "name": "SmithConjecture35.rightmostSupports",
+      "type": "{k n : ℕ} → Equiv.Perm (Fin k) → Equiv.Perm (Fin n) → Finset (Finset (Fin n))",
+      "value": "fun {k n : ℕ} (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)) =>\n  {S ∈ Finset.univ.powerset | SmithConjecture35.IsRightmostSupport σ π S}"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "SmithConjecture35.permEZ_power_polynomial",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SmithConjecture35.smith_prop_32",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "SmithConjecture35.isSumIndecomposable_iff_no_directSum",
+      "statement": "∀ {n : ℕ} (π : Equiv.Perm (Fin n)), SmithConjecture35.IsSumIndecomposable π ↔ 0 < n ∧ ¬∃ (m : ℕ) (k : ℕ) (h : m + k = n) (σ : Equiv.Perm (Fin m)) (τ : Equiv.Perm (Fin k)), 0 < m ∧ 0 < k ∧ ∀ (i : Fin (m + k)), ↑(π (Fin.cast h i)) = ↑((SmithConjecture35.directSum σ τ) i)",
+      "statement_sha256": "180066e4c00f67a6eb9d99a6a305751abd714cbc38cd9203c3832306184c41ce",
+      "statement_typed": "∀ {n : ℕ} (π : Equiv.Perm (Fin n)), SmithConjecture35.IsSumIndecomposable π ↔ 0 < n ∧ ¬∃ (m : ℕ) (k : ℕ) (h : m + k = n) (σ : Equiv.Perm (Fin m)) (τ : Equiv.Perm (Fin k)), 0 < m ∧ 0 < k ∧ ∀ (i : Fin (m + k)), (↑((π : Fin n → Fin n) (Fin.cast h i)) : ℕ) = (↑((SmithConjecture35.directSum σ τ : Fin (m + k) → Fin (m + k)) i) : ℕ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "SmithConjecture35.permEZ_power_polynomial",
+      "statement": "∀ {a l : ℕ} (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)), SmithConjecture35.IsSumIndecomposable α → SmithConjecture35.IsSumIndecomposable lam → 2 ≤ l → ∀ (m n : ℕ), 1 ≤ m → m ≤ n → SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.permPow lam m)) (SmithConjecture35.directSum α (SmithConjecture35.permPow lam n)) = ∑ k ∈ Finset.range (n - m + 1), (-1) ^ (n - m + 1 - k) * ↑((n - 1 - k).choose (m - 1)) * SmithConjecture35.permEZ α lam ^ k",
+      "statement_sha256": "c822fe60e7e898985c3ca6c6b0422469e441f5d6ea454a7418238b696f3db741",
+      "statement_typed": "∀ {a l : ℕ} (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)), SmithConjecture35.IsSumIndecomposable α → SmithConjecture35.IsSumIndecomposable lam → 2 ≤ l → ∀ (m n : ℕ), 1 ≤ m → m ≤ n → SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.permPow lam m)) (SmithConjecture35.directSum α (SmithConjecture35.permPow lam n)) = ∑ k ∈ Finset.range (n - m + 1), (-1) ^ (n - m + 1 - k) * (↑((n - 1 - k).choose (m - 1)) : ℤ) * SmithConjecture35.permEZ α lam ^ k"
+    },
+    {
+      "name": "SmithConjecture35.position_avoidance_dual",
+      "statement": "∀ {k n : ℕ} (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)), SmithConjecture35.permEZ σ π = ∑ U ∈ Finset.univ.powerset with ∀ S ∈ SmithConjecture35.rightmostSupports σ π, ¬S ⊆ U, (-1) ^ (Finset.univ \\ U).card",
+      "statement_sha256": "4365f7516506a5deed63442abded348ee2940341988d3137c867132640acf487"
+    },
+    {
+      "name": "SmithConjecture35.smith_conjecture_35",
+      "statement": "∀ {a l : ℕ} (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)), SmithConjecture35.IsSumIndecomposable α → SmithConjecture35.IsSumIndecomposable lam → SmithConjecture35.permEZ α lam = 0 → ∀ (m n : ℕ), 1 ≤ m → 1 ≤ n → SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.permPow lam m)) (SmithConjecture35.directSum α (SmithConjecture35.permPow lam n)) = SmithConjecture35.permEZ (SmithConjecture35.permPow lam m) (SmithConjecture35.permPow lam n)",
+      "statement_sha256": "e4fbedb61bb847057f001dd33dcc5c9c0b1fcb3c6de4b4a832522b62c8501871"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "SmithConjecture35.smith_prop_32",
+      "statement": "∀ {l : ℕ} (lam : Equiv.Perm (Fin l)), SmithConjecture35.IsSumIndecomposable lam → 2 ≤ l → ∀ (m n : ℕ), 1 ≤ m → m ≤ n → SmithConjecture35.permEZ (SmithConjecture35.permPow lam m) (SmithConjecture35.permPow lam n) = (-1) ^ (n - m + 1) * ↑((n - 1).choose (m - 1))",
+      "statement_sha256": "7a77398f22b1e33142e82bf15aa00deebf05cceb5af134e4c0380a2264047ebe",
+      "statement_typed": "∀ {l : ℕ} (lam : Equiv.Perm (Fin l)), SmithConjecture35.IsSumIndecomposable lam → 2 ≤ l → ∀ (m n : ℕ), 1 ≤ m → m ≤ n → SmithConjecture35.permEZ (SmithConjecture35.permPow lam m) (SmithConjecture35.permPow lam n) = (-1) ^ (n - m + 1) * (↑((n - 1).choose (m - 1)) : ℤ)"
+    },
+    {
+      "name": "SmithConjecture35.two_block_cancellation",
+      "statement": "∀ {a l b t : ℕ} (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l)) (β : Equiv.Perm (Fin b)) (π : Equiv.Perm (Fin t)), SmithConjecture35.IsSumIndecomposable α → SmithConjecture35.IsSumIndecomposable lam → 2 ≤ l → SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.directSum lam β)) (SmithConjecture35.directSum α (SmithConjecture35.directSum lam π)) - SmithConjecture35.permEZ (SmithConjecture35.directSum lam β) (SmithConjecture35.directSum lam π) = SmithConjecture35.permEZ α lam * (SmithConjecture35.permEZ (SmithConjecture35.directSum lam β) π - SmithConjecture35.permEZ (SmithConjecture35.directSum α (SmithConjecture35.directSum lam β)) π)",
+      "statement_sha256": "d97fc4f97d14aca885f5a38127f9dae21127a10f516569d184c8236a5bd8bfa2"
+    }
+  ]
+}

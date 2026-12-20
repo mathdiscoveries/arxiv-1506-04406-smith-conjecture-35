@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SmithConjecture35.two_block_cancellation",
+    "SmithConjecture35.smith_conjecture_35",
+    "SmithConjecture35.permEZ_power_polynomial",
+    "SmithConjecture35.smith_prop_32",
+    "SmithConjecture35.position_avoidance_dual",
+    "SmithConjecture35.isSumIndecomposable_iff_no_directSum"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}
