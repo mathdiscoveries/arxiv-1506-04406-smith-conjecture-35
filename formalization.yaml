@@ -18,12 +18,12 @@ sources:
   - title: "Proof of Smith's Conjecture 35 via a Two-Block Cancellation Identity for the Permutation Poset EZ Invariant (arXiv:1506.04406)"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-1506-04406-smith-conjecture-35"
+    id: "https://doi.org/10.5281/zenodo.25469241"
     type: paper
-    location: "https://mathdiscoveries.org/results/arxiv-1506-04406-smith-conjecture-35"
+    location: "https://doi.org/10.5281/zenodo.25469241"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research finding. All 3 main theorems and 3 supporting results (6 compared declarations; zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. No prior proof was found in the searches logged. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research finding. All 3 main theorems and 3 supporting results (6 compared declarations; zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. No prior proof was found in the searches logged. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1506-04406-smith-conjecture-35."
   - title: "A Formula for the Mobius Function of the Permutation Poset Based on a Topological Decomposition"
     authors:
       - "Jason P. Smith"
