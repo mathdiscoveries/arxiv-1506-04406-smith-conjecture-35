@@ -36,9 +36,9 @@
     },
     {
       "path": "SmithConjecture35/receipt.json",
-      "source_sha256": "cdd9f1f40cf72d935f71d344dbc15bdac9a593a3ef1e02231e07bd76ba6d4ef9",
-      "source_lines": 1275,
-      "reader_sha256": "0d5efdb3b44a27466402b9f26367abfeb8ab6d121879ee2c6ccc9afe210561a8",
+      "source_sha256": "6b4dbb2c55e8e7f6a9fbd9faabc0e7385fa9f459ac98124aa532396cbdb0a6c8",
+      "source_lines": 1303,
+      "reader_sha256": "bf58b4d6ba38c0f324db9c71b407b4047e15c32de2ee8a36b83183b3304cbb75",
       "reader_lines": 1126,
       "summary": "standalone reader metadata export"
     },

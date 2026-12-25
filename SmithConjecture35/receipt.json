@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "SmithConjecture35/Verify.lean",
-  "print_axioms_statements": 74,
+  "declarations_verified": 74,
+  "axioms_stdout_sha256": "4a0891227e2ce2a9d99fc221a371949df7a53c59ee6fe238e58db2d23bb35202",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -61,447 +62,6 @@
     },
     "errors": []
   },
-  "target": "SmithConjecture35",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "SmithConjecture35/Sanity.lean",
-  "source_files": 7,
-  "sources_sha256": "71430ddb33a1fd59396229d2a8d2b9716e4efbf13eddb7b2d643a706f5c37a31",
-  "per_file_sha256": {
-    "SmithConjecture35.lean": "4208b77d72a6456e22064efe7386ae13231bc13f7e894206aef966f7d56ca80a",
-    "SmithConjecture35/Abstract.lean": "c23233aed8f32db29ceee6e551ea055020e47076e14ab5f6320517e560c93058",
-    "SmithConjecture35/Defs.lean": "b568ed1e3ec08be7dcc7d0f00d4ed5900d2930e313914bdb1bf577713222c235",
-    "SmithConjecture35/Main.lean": "08e6d5556f8360830f0e2636e5ef67e679228dc960700d7182b82a806e10bc24",
-    "SmithConjecture35/PermPoset.lean": "8ce75ac2fb762e14c1273b578c99457e440602c81232274fc3d57cd4c828ee8d",
-    "SmithConjecture35/Sanity.lean": "595c19b446f53d2d0ba7808cce2a46824a1d0e38f6c9eb731307110fe8007391",
-    "SmithConjecture35/Verify.lean": "e0c590ada606b88f0038ec5023f5518b104c6556c76128a12d8d0f4392071820"
-  },
-  "inputs_sha256": {
-    "SmithConjecture35/Verify.lean": "e0c590ada606b88f0038ec5023f5518b104c6556c76128a12d8d0f4392071820",
-    "SmithConjecture35.lean": "4208b77d72a6456e22064efe7386ae13231bc13f7e894206aef966f7d56ca80a",
-    "SmithConjecture35/Abstract.lean": "c23233aed8f32db29ceee6e551ea055020e47076e14ab5f6320517e560c93058",
-    "SmithConjecture35/Defs.lean": "b568ed1e3ec08be7dcc7d0f00d4ed5900d2930e313914bdb1bf577713222c235",
-    "SmithConjecture35/Main.lean": "08e6d5556f8360830f0e2636e5ef67e679228dc960700d7182b82a806e10bc24",
-    "SmithConjecture35/PermPoset.lean": "8ce75ac2fb762e14c1273b578c99457e440602c81232274fc3d57cd4c828ee8d",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "09e725d004dae60dc76db446db008e01792aebce4399627e16c63ca7b24fa9bb"
-  },
-  "per_file_code_signatures": {
-    "SmithConjecture35.lean": {
-      "code_sha256": "9024ee68992c7ba7faa26e32e94e63bb222805868084a670c473d625d3253dd9",
-      "code_lines": 5,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SmithConjecture35/Abstract.lean": {
-      "code_sha256": "e2e18fdd01215b68d1c5436d8c512839da8b9fbf4ca93559cb5d870ea52ba6c7",
-      "code_lines": 308,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          106,
-          false,
-          "decl_doc"
-        ],
-        [
-          128,
-          false,
-          "decl_doc"
-        ],
-        [
-          133,
-          false,
-          "decl_doc"
-        ],
-        [
-          135,
-          false,
-          "decl_doc"
-        ],
-        [
-          137,
-          false,
-          "decl_doc"
-        ],
-        [
-          167,
-          false,
-          "decl_doc"
-        ],
-        [
-          226,
-          false,
-          "decl_doc"
-        ],
-        [
-          228,
-          false,
-          "decl_doc"
-        ],
-        [
-          231,
-          false,
-          "decl_doc"
-        ],
-        [
-          246,
-          false,
-          "decl_doc"
-        ],
-        [
-          258,
-          false,
-          "decl_doc"
-        ],
-        [
-          270,
-          false,
-          "decl_doc"
-        ],
-        [
-          296,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SmithConjecture35/Defs.lean": {
-      "code_sha256": "40ded07e691b9c0d3f8240be12cc7cd40c440272a83cbc95538460174fe19b9b",
-      "code_lines": 36,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SmithConjecture35/Main.lean": {
-      "code_sha256": "c4ef8336ff2bdffbb03e680ff9aa62864ae972a6dea6259845f92d1b58414b34",
-      "code_lines": 284,
-      "doc_slots": [
-        [
-          13,
-          false,
-          "mod_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ],
-        [
-          115,
-          false,
-          "decl_doc"
-        ],
-        [
-          154,
-          false,
-          "decl_doc"
-        ],
-        [
-          196,
-          false,
-          "decl_doc"
-        ],
-        [
-          249,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SmithConjecture35/PermPoset.lean": {
-      "code_sha256": "e8de807f9c51fb717566a5416df5a479adefc5450c620293c1415f34ba55cedd",
-      "code_lines": 1616,
-      "doc_slots": [
-        [
-          16,
-          false,
-          "mod_doc"
-        ],
-        [
-          19,
-          false,
-          "mod_doc"
-        ],
-        [
-          55,
-          false,
-          "mod_doc"
-        ],
-        [
-          173,
-          false,
-          "mod_doc"
-        ],
-        [
-          173,
-          false,
-          "decl_doc"
-        ],
-        [
-          393,
-          false,
-          "mod_doc"
-        ],
-        [
-          470,
-          false,
-          "mod_doc"
-        ],
-        [
-          513,
-          false,
-          "decl_doc"
-        ],
-        [
-          635,
-          false,
-          "mod_doc"
-        ],
-        [
-          690,
-          false,
-          "mod_doc"
-        ],
-        [
-          865,
-          false,
-          "mod_doc"
-        ],
-        [
-          939,
-          false,
-          "mod_doc"
-        ],
-        [
-          939,
-          false,
-          "decl_doc"
-        ],
-        [
-          1069,
-          false,
-          "decl_doc"
-        ],
-        [
-          1271,
-          false,
-          "decl_doc"
-        ],
-        [
-          1428,
-          false,
-          "decl_doc"
-        ],
-        [
-          1551,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SmithConjecture35/Sanity.lean": {
-      "code_sha256": "b293311cc2507b9b5696b0b62a16f4617c2e5bbe8d42d9693e78214d75ba713c",
-      "code_lines": 307,
-      "doc_slots": [
-        [
-          11,
-          false,
-          "mod_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          85,
-          false,
-          "decl_doc"
-        ],
-        [
-          169,
-          false,
-          "mod_doc"
-        ],
-        [
-          199,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SmithConjecture35/Verify.lean": {
-      "code_sha256": "499cbb3f518ec08927dfa239785d97d2ce5355937651f0aa1b66812f8c83bae6",
-      "code_lines": 76,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "09e725d004dae60dc76db446db008e01792aebce4399627e16c63ca7b24fa9bb",
-    "lakefile.toml": "1d8cdf75e9808e01c2e7b4cbc09cad166f4520163e982e2cdfe789ca44e48db8"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "SmithConjecture35.Sanity.sanity_permEZ_pos",
-      "SmithConjecture35.Sanity.sanity_rightmostSupports_pos",
-      "SmithConjecture35.Sanity.permEZ_perm21_perm2413",
-      "SmithConjecture35.Sanity.sanity_permEZ_neg",
-      "SmithConjecture35.Sanity.perm2413_indec",
-      "SmithConjecture35.Sanity.witness_two_block_cancellation",
-      "SmithConjecture35.Sanity.sanity_permPow_pos",
-      "SmithConjecture35.Sanity.sanity_adjStep_pos",
-      "SmithConjecture35.Sanity.sanity_directSum_neg",
-      "SmithConjecture35.Sanity.rightmostSupports_perm21_perm2413",
-      "SmithConjecture35.Sanity.witness_permEZ_power_polynomial",
-      "SmithConjecture35.Sanity.perm2413_no_adj",
-      "SmithConjecture35.Sanity.sanity_isSumIndecomposable_neg",
-      "SmithConjecture35.Sanity.sanity_adjStep_neg",
-      "SmithConjecture35.Sanity.sanity_isRightmostSupport_pos",
-      "SmithConjecture35.Sanity.sanity_isRightmostSupport_neg",
-      "SmithConjecture35.Sanity.sanity_permPow_neg",
-      "SmithConjecture35.Sanity.witness_isSumIndecomposable_iff_no_directSum",
-      "SmithConjecture35.Sanity.sanity_rightmostSupports_neg",
-      "SmithConjecture35.Sanity.perm21_indec",
-      "SmithConjecture35.Sanity.witness_smith_conjecture_35",
-      "SmithConjecture35.Sanity.sanity_directSum_pos",
-      "SmithConjecture35.Sanity.witness_position_avoidance_dual",
-      "SmithConjecture35.Sanity.sanity_isSumIndecomposable_pos",
-      "SmithConjecture35.Sanity.witness_smith_prop_32"
-    ],
-    "nonvacuous_witnesses": 4,
-    "positive_tests": 11,
-    "negative_tests": 8,
-    "errors": []
-  },
-  "declarations_verified": 74,
-  "axioms_stdout_sha256": "4a0891227e2ce2a9d99fc221a371949df7a53c59ee6fe238e58db2d23bb35202",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -621,6 +181,7 @@
     "spec_comparator_checked": 15,
     "spec_comparator_theorems_checked": 6,
     "spec_comparator_definitions_checked": 9,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -1122,5 +683,444 @@
         "SmithConjecture35.Sanity.sanity_rightmostSupports_neg"
       ]
     }
+  },
+  "target": "SmithConjecture35",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "SmithConjecture35/Sanity.lean",
+  "source_files": 7,
+  "sources_sha256": "71430ddb33a1fd59396229d2a8d2b9716e4efbf13eddb7b2d643a706f5c37a31",
+  "per_file_sha256": {
+    "SmithConjecture35.lean": "4208b77d72a6456e22064efe7386ae13231bc13f7e894206aef966f7d56ca80a",
+    "SmithConjecture35/Abstract.lean": "c23233aed8f32db29ceee6e551ea055020e47076e14ab5f6320517e560c93058",
+    "SmithConjecture35/Defs.lean": "b568ed1e3ec08be7dcc7d0f00d4ed5900d2930e313914bdb1bf577713222c235",
+    "SmithConjecture35/Main.lean": "08e6d5556f8360830f0e2636e5ef67e679228dc960700d7182b82a806e10bc24",
+    "SmithConjecture35/PermPoset.lean": "8ce75ac2fb762e14c1273b578c99457e440602c81232274fc3d57cd4c828ee8d",
+    "SmithConjecture35/Sanity.lean": "595c19b446f53d2d0ba7808cce2a46824a1d0e38f6c9eb731307110fe8007391",
+    "SmithConjecture35/Verify.lean": "e0c590ada606b88f0038ec5023f5518b104c6556c76128a12d8d0f4392071820"
+  },
+  "inputs_sha256": {
+    "SmithConjecture35/Verify.lean": "e0c590ada606b88f0038ec5023f5518b104c6556c76128a12d8d0f4392071820",
+    "SmithConjecture35.lean": "4208b77d72a6456e22064efe7386ae13231bc13f7e894206aef966f7d56ca80a",
+    "SmithConjecture35/Abstract.lean": "c23233aed8f32db29ceee6e551ea055020e47076e14ab5f6320517e560c93058",
+    "SmithConjecture35/Defs.lean": "b568ed1e3ec08be7dcc7d0f00d4ed5900d2930e313914bdb1bf577713222c235",
+    "SmithConjecture35/Main.lean": "08e6d5556f8360830f0e2636e5ef67e679228dc960700d7182b82a806e10bc24",
+    "SmithConjecture35/PermPoset.lean": "8ce75ac2fb762e14c1273b578c99457e440602c81232274fc3d57cd4c828ee8d",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "09e725d004dae60dc76db446db008e01792aebce4399627e16c63ca7b24fa9bb"
+  },
+  "per_file_code_signatures": {
+    "SmithConjecture35.lean": {
+      "code_sha256": "9024ee68992c7ba7faa26e32e94e63bb222805868084a670c473d625d3253dd9",
+      "code_lines": 5,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SmithConjecture35/Abstract.lean": {
+      "code_sha256": "e2e18fdd01215b68d1c5436d8c512839da8b9fbf4ca93559cb5d870ea52ba6c7",
+      "code_lines": 308,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ],
+        [
+          258,
+          false,
+          "decl_doc"
+        ],
+        [
+          270,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SmithConjecture35/Defs.lean": {
+      "code_sha256": "40ded07e691b9c0d3f8240be12cc7cd40c440272a83cbc95538460174fe19b9b",
+      "code_lines": 36,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SmithConjecture35/Main.lean": {
+      "code_sha256": "c4ef8336ff2bdffbb03e680ff9aa62864ae972a6dea6259845f92d1b58414b34",
+      "code_lines": 284,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SmithConjecture35/PermPoset.lean": {
+      "code_sha256": "e8de807f9c51fb717566a5416df5a479adefc5450c620293c1415f34ba55cedd",
+      "code_lines": 1616,
+      "doc_slots": [
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          55,
+          false,
+          "mod_doc"
+        ],
+        [
+          173,
+          false,
+          "mod_doc"
+        ],
+        [
+          173,
+          false,
+          "decl_doc"
+        ],
+        [
+          393,
+          false,
+          "mod_doc"
+        ],
+        [
+          470,
+          false,
+          "mod_doc"
+        ],
+        [
+          513,
+          false,
+          "decl_doc"
+        ],
+        [
+          635,
+          false,
+          "mod_doc"
+        ],
+        [
+          690,
+          false,
+          "mod_doc"
+        ],
+        [
+          865,
+          false,
+          "mod_doc"
+        ],
+        [
+          939,
+          false,
+          "mod_doc"
+        ],
+        [
+          939,
+          false,
+          "decl_doc"
+        ],
+        [
+          1069,
+          false,
+          "decl_doc"
+        ],
+        [
+          1271,
+          false,
+          "decl_doc"
+        ],
+        [
+          1428,
+          false,
+          "decl_doc"
+        ],
+        [
+          1551,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SmithConjecture35/Sanity.lean": {
+      "code_sha256": "b293311cc2507b9b5696b0b62a16f4617c2e5bbe8d42d9693e78214d75ba713c",
+      "code_lines": 307,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "mod_doc"
+        ],
+        [
+          199,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SmithConjecture35/Verify.lean": {
+      "code_sha256": "499cbb3f518ec08927dfa239785d97d2ce5355937651f0aa1b66812f8c83bae6",
+      "code_lines": 76,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "09e725d004dae60dc76db446db008e01792aebce4399627e16c63ca7b24fa9bb",
+    "lakefile.toml": "1d8cdf75e9808e01c2e7b4cbc09cad166f4520163e982e2cdfe789ca44e48db8"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "SmithConjecture35.Sanity.sanity_permEZ_pos",
+      "SmithConjecture35.Sanity.sanity_rightmostSupports_pos",
+      "SmithConjecture35.Sanity.permEZ_perm21_perm2413",
+      "SmithConjecture35.Sanity.sanity_permEZ_neg",
+      "SmithConjecture35.Sanity.perm2413_indec",
+      "SmithConjecture35.Sanity.witness_two_block_cancellation",
+      "SmithConjecture35.Sanity.sanity_permPow_pos",
+      "SmithConjecture35.Sanity.sanity_adjStep_pos",
+      "SmithConjecture35.Sanity.sanity_directSum_neg",
+      "SmithConjecture35.Sanity.rightmostSupports_perm21_perm2413",
+      "SmithConjecture35.Sanity.witness_permEZ_power_polynomial",
+      "SmithConjecture35.Sanity.perm2413_no_adj",
+      "SmithConjecture35.Sanity.sanity_isSumIndecomposable_neg",
+      "SmithConjecture35.Sanity.sanity_adjStep_neg",
+      "SmithConjecture35.Sanity.sanity_isRightmostSupport_pos",
+      "SmithConjecture35.Sanity.sanity_isRightmostSupport_neg",
+      "SmithConjecture35.Sanity.sanity_permPow_neg",
+      "SmithConjecture35.Sanity.witness_isSumIndecomposable_iff_no_directSum",
+      "SmithConjecture35.Sanity.sanity_rightmostSupports_neg",
+      "SmithConjecture35.Sanity.perm21_indec",
+      "SmithConjecture35.Sanity.witness_smith_conjecture_35",
+      "SmithConjecture35.Sanity.sanity_directSum_pos",
+      "SmithConjecture35.Sanity.witness_position_avoidance_dual",
+      "SmithConjecture35.Sanity.sanity_isSumIndecomposable_pos",
+      "SmithConjecture35.Sanity.witness_smith_prop_32"
+    ],
+    "nonvacuous_witnesses": 4,
+    "positive_tests": 11,
+    "negative_tests": 8,
+    "errors": []
   }
 }
