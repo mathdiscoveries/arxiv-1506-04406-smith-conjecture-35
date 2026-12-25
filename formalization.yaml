@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Proof of Smith's Conjecture 35 via a Two-Block Cancellation Identity for the Permutation Poset EZ Invariant (arXiv:1506.04406)"
-  description: "Standalone pure-kernel Lean 4.35 + Mathlib formalization proving Conjecture 35 of Jason P. Smith (arXiv:1506.04406v3, p. 16) on the permutation pattern poset EZ invariant, unconditionally verifying 3 main theorems and 3 supporting results (6 compared declarations, all proved in the Lean 4 library using standard axioms only). For sum-indecomposable permutations alpha and lambda with |lambda| >= 2 and arbitrary beta, pi, putting q = lambda + beta and p = alpha + q gives EZ(p, alpha + lambda + pi) - EZ(q, lambda + pi) = EZ(alpha, lambda) * (EZ(q, pi) - EZ(p, pi)). Setting EZ(alpha, lambda) = 0 and handling |lambda| = 1 separately settles Smith's Conjecture 35, EZ(alpha + lambda^m, alpha + lambda^n) = EZ(lambda^m, lambda^n), for all positive m, n, and yields Smith's Proposition 32 and an exact polynomial in EZ(alpha, lambda). No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1506-04406-smith-conjecture-35"
+  description: "Standalone pure-kernel Lean 4.35 + Mathlib formalization proving Conjecture 35 of Jason P. Smith (arXiv:1506.04406v3, p. 16) on the permutation pattern poset EZ invariant, unconditionally verifying 3 main theorems and 3 supporting results (6 compared declarations, all proved in the Lean 4 library using standard axioms only). For sum-indecomposable permutations alpha and lambda with |lambda| >= 2 and arbitrary beta, pi, putting q = lambda + beta and p = alpha + q gives EZ(p, alpha + lambda + pi) - EZ(q, lambda + pi) = EZ(alpha, lambda) * (EZ(q, pi) - EZ(p, pi)). Setting EZ(alpha, lambda) = 0 and handling |lambda| = 1 separately settles Smith's Conjecture 35, EZ(alpha + lambda^m, alpha + lambda^n) = EZ(lambda^m, lambda^n), for all positive m, n. A one-block recurrence re-proves Smith's Proposition 32, which with the two-block identity and an inner-block recurrence gives an exact polynomial in EZ(alpha, lambda). No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1506-04406-smith-conjecture-35"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -32,7 +32,7 @@ sources:
     location: "https://arxiv.org/abs/1506.04406"
     relationship: independently-proves
     author_endorsement: not-contacted
-    note: "Open-access preprint arXiv:1506.04406v3 (22 May 2017, PDF and LaTeX source read in full): introduces Conjecture 35 (p. 16), the open problem settled here, along with Definitions 1, 3, 6, 8, the displayed definition of EZ (p. 8), Definition 26, Proposition 27, Definition 28, and Propositions 32-34; the paper proves Proposition 32 (p. 15), which this Lean 4 package independently re-proves from its two-block cancellation identity."
+    note: "Open-access preprint arXiv:1506.04406v3 (22 May 2017, PDF and LaTeX source read in full): introduces Conjecture 35 (p. 16), the open problem settled here, along with Definitions 1, 3, 6, 8, the displayed definition of EZ (p. 8), Definition 26, Proposition 27, Definition 28, and Propositions 32-34; the paper proves Proposition 32 (p. 15), which this Lean 4 package independently re-proves by induction from a one-block recurrence."
   - title: "On the Mobius Function and Topology of the Permutation Poset"
     authors:
       - "Jason P. Smith"
