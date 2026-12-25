@@ -7,7 +7,7 @@
   "spec_footguns": [
     {
       "file": "Challenge.lean",
-      "line": 111,
+      "line": 115,
       "kind": "nat_truncating_sub",
       "declaration": "SmithConjecture35.permEZ_power_polynomial",
       "snippet": "∑ k ∈ Finset.range (n - m + 1),",
@@ -21,7 +21,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 122,
+      "line": 126,
       "kind": "nat_truncating_sub",
       "declaration": "SmithConjecture35.smith_prop_32",
       "snippet": "(-1 : ℤ) ^ (n - m + 1) * ((Nat.choose (n - 1) (m - 1) : ℕ) : ℤ)",
@@ -35,7 +35,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 88,
+      "line": 92,
       "kind": "nat_truncating_sub",
       "declaration": "SmithConjecture35.two_block_cancellation",
       "snippet": "permEZ (directSum α (directSum lam β)) (directSum α (directSum lam π)) -",
@@ -688,23 +688,23 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "SmithConjecture35/Sanity.lean",
   "source_files": 7,
-  "sources_sha256": "71430ddb33a1fd59396229d2a8d2b9716e4efbf13eddb7b2d643a706f5c37a31",
+  "sources_sha256": "9976ca4d9d5f8e86e1a08e1ed35d100abc464b0fe56b68eea2815b906dbdc397",
   "per_file_sha256": {
     "SmithConjecture35.lean": "4208b77d72a6456e22064efe7386ae13231bc13f7e894206aef966f7d56ca80a",
-    "SmithConjecture35/Abstract.lean": "c23233aed8f32db29ceee6e551ea055020e47076e14ab5f6320517e560c93058",
+    "SmithConjecture35/Abstract.lean": "ac1810d7186e4dfd56465f5dc655e04e46ee057154795db89b616b81e72f8d8a",
     "SmithConjecture35/Defs.lean": "b568ed1e3ec08be7dcc7d0f00d4ed5900d2930e313914bdb1bf577713222c235",
-    "SmithConjecture35/Main.lean": "08e6d5556f8360830f0e2636e5ef67e679228dc960700d7182b82a806e10bc24",
-    "SmithConjecture35/PermPoset.lean": "8ce75ac2fb762e14c1273b578c99457e440602c81232274fc3d57cd4c828ee8d",
-    "SmithConjecture35/Sanity.lean": "595c19b446f53d2d0ba7808cce2a46824a1d0e38f6c9eb731307110fe8007391",
-    "SmithConjecture35/Verify.lean": "e0c590ada606b88f0038ec5023f5518b104c6556c76128a12d8d0f4392071820"
+    "SmithConjecture35/Main.lean": "cf431f0379b93599af150e713fdc2bc3ce7fdf82a2e39dd55e83803122a4f3b7",
+    "SmithConjecture35/PermPoset.lean": "a0f0eac33c5d2ace9821b12bec05d682141b235bd7cab25019e37208ab49e8ab",
+    "SmithConjecture35/Sanity.lean": "098c8bf84ae5e5967b503af3190eb43bab0a6c70585554fcd57317cdb13adf75",
+    "SmithConjecture35/Verify.lean": "b1cc5932e058a988df5c0d3fed6d59ea314791aa2d71c8b5745d16782710e6a9"
   },
   "inputs_sha256": {
-    "SmithConjecture35/Verify.lean": "e0c590ada606b88f0038ec5023f5518b104c6556c76128a12d8d0f4392071820",
+    "SmithConjecture35/Verify.lean": "b1cc5932e058a988df5c0d3fed6d59ea314791aa2d71c8b5745d16782710e6a9",
     "SmithConjecture35.lean": "4208b77d72a6456e22064efe7386ae13231bc13f7e894206aef966f7d56ca80a",
-    "SmithConjecture35/Abstract.lean": "c23233aed8f32db29ceee6e551ea055020e47076e14ab5f6320517e560c93058",
+    "SmithConjecture35/Abstract.lean": "ac1810d7186e4dfd56465f5dc655e04e46ee057154795db89b616b81e72f8d8a",
     "SmithConjecture35/Defs.lean": "b568ed1e3ec08be7dcc7d0f00d4ed5900d2930e313914bdb1bf577713222c235",
-    "SmithConjecture35/Main.lean": "08e6d5556f8360830f0e2636e5ef67e679228dc960700d7182b82a806e10bc24",
-    "SmithConjecture35/PermPoset.lean": "8ce75ac2fb762e14c1273b578c99457e440602c81232274fc3d57cd4c828ee8d",
+    "SmithConjecture35/Main.lean": "cf431f0379b93599af150e713fdc2bc3ce7fdf82a2e39dd55e83803122a4f3b7",
+    "SmithConjecture35/PermPoset.lean": "a0f0eac33c5d2ace9821b12bec05d682141b235bd7cab25019e37208ab49e8ab",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "09e725d004dae60dc76db446db008e01792aebce4399627e16c63ca7b24fa9bb"
   },

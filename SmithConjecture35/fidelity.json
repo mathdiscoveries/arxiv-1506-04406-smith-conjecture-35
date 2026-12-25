@@ -1,169 +1,99 @@
 {
   "schema_version": 2,
-  "target": "SmithConjecture35",
-  "spec_module": "Challenge",
   "discipline": "pure-math",
-  "spec_sha256": "1fe5442e647fd24c8e9b46bc2c0e9ede319152e8e951a5b6cd53385892a2b40a",
-  "sources_sha256": "71430ddb33a1fd59396229d2a8d2b9716e4efbf13eddb7b2d643a706f5c37a31",
+  "sources_sha256": "9976ca4d9d5f8e86e1a08e1ed35d100abc464b0fe56b68eea2815b906dbdc397",
   "verdict": "PASS",
   "blocking_reds": 0,
-  "open_problems": [],
-  "external_hypotheses": [],
   "scope": {
     "axiom_reports": 74,
     "specification_definitions": 7,
     "compared_theorems": 6,
     "supporting": 68,
-    "note": "axiom_reports counts standalone #print axioms queries in SmithConjecture35/Verify.lean (6 compared theorems plus 68 supporting public lemmas)."
+    "note": "Verify.lean runs #print axioms on 74 public theorems and lemmas: the 6 compared theorems and 68 supporting ones from the Abstract, PermPoset and Main modules. It does not query the 2 private lemmas (ez_finset_cover_eq and directSum_permPow_succ_eq), the 25 theorems and lemmas of Sanity.lean, or any definition. The receipt records axiom lists for those 25 separately. The 7 specification definitions are compared between Challenge.lean and the solution."
   },
   "claims": [
     {
-      "claim_id": "C1",
+      "id": "claim-1",
+      "is_main": true,
       "informal_statement": "For sum-indecomposable alpha, sum-indecomposable lambda with |lambda| >= 2, and arbitrary (possibly empty) beta and pi, putting q = lambda + beta and p = alpha + q gives EZ(p, alpha + (lambda + pi)) - EZ(q, lambda + pi) = EZ(alpha, lambda) * (EZ(q, pi) - EZ(p, pi)).",
       "lean_theorem": "SmithConjecture35.two_block_cancellation",
       "lean_statement_sha256": "d97fc4f97d14aca885f5a38127f9dae21127a10f516569d184c8236a5bd8bfa2",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "SmithConjecture35.Sanity.witness_two_block_cancellation"
     },
     {
-      "claim_id": "C2",
+      "id": "claim-2",
+      "is_main": true,
       "informal_statement": "Smith's Conjecture 35 (arXiv:1506.04406v3, p. 16): for sum-indecomposable alpha and lambda with EZ(alpha, lambda) = 0 and all positive integers m, n >= 1 (including both |lambda| >= 2 and |lambda| = 1), EZ(alpha + lambda^m, alpha + lambda^n) = EZ(lambda^m, lambda^n).",
       "lean_theorem": "SmithConjecture35.smith_conjecture_35",
       "lean_statement_sha256": "e4fbedb61bb847057f001dd33dcc5c9c0b1fcb3c6de4b4a832522b62c8501871",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "SmithConjecture35.Sanity.witness_smith_conjecture_35"
     },
     {
-      "claim_id": "C3",
+      "id": "claim-3",
+      "is_main": true,
       "informal_statement": "Exact closed-form polynomial formula: for sum-indecomposable alpha and lambda with |lambda| >= 2 and 1 <= m <= n, EZ(alpha + lambda^m, alpha + lambda^n) = sum_{k=0}^{n-m} (-1)^{n-m+1-k} C(n - 1 - k, m - 1) EZ(alpha, lambda)^k.",
       "lean_theorem": "SmithConjecture35.permEZ_power_polynomial",
       "lean_statement_sha256": "c822fe60e7e898985c3ca6c6b0422469e441f5d6ea454a7418238b696f3db741",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "SmithConjecture35.Sanity.witness_permEZ_power_polynomial"
     },
     {
-      "claim_id": "C4",
+      "id": "claim-4",
+      "is_main": false,
       "informal_statement": "Smith's Proposition 32 (arXiv:1506.04406v3, p. 15): for sum-indecomposable lambda with |lambda| >= 2 and 1 <= m <= n, EZ(lambda^m, lambda^n) = (-1)^{n-m+1} C(n - 1, m - 1).",
       "lean_theorem": "SmithConjecture35.smith_prop_32",
       "lean_statement_sha256": "7a77398f22b1e33142e82bf15aa00deebf05cceb5af134e4c0380a2264047ebe",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
       "witness_coverage": "required",
       "nonvacuous_witness": "SmithConjecture35.Sanity.witness_smith_prop_32"
     },
     {
-      "claim_id": "C5",
-      "informal_statement": "Position-avoidance dual: for all permutations sigma and pi, EZ(sigma, pi) equals the sum of (-1)^{|Fin n U|} over all subsets U of Fin n containing no rightmost support of sigma in pi.",
+      "id": "claim-5",
+      "is_main": false,
+      "informal_statement": "Position-avoidance dual: for all permutations sigma and pi, EZ(sigma, pi) equals the sum of (-1)^{|complement of U in Fin n|} over all subsets U of Fin n containing no rightmost support of sigma in pi.",
       "lean_theorem": "SmithConjecture35.position_avoidance_dual",
       "lean_statement_sha256": "4365f7516506a5deed63442abded348ee2940341988d3137c867132640acf487",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
-      "witness_coverage": "inapplicable",
-      "nonvacuous_witness": ""
+      "witness_coverage": "inapplicable"
     },
     {
-      "claim_id": "C6",
+      "id": "claim-6",
+      "is_main": false,
       "informal_statement": "A permutation $\\pi \\in S_n$ satisfies `IsSumIndecomposable π` if and only if $n > 0$ and $\\pi$ is not equal (up to `Fin.cast`) to `directSum σ τ` for any nonempty permutations $\\sigma \\in S_m$ and $\\tau \\in S_k$ with $m + k = n$.",
       "lean_theorem": "SmithConjecture35.isSumIndecomposable_iff_no_directSum",
       "lean_statement_sha256": "180066e4c00f67a6eb9d99a6a305751abd714cbc38cd9203c3832306184c41ce",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
-      "witness_coverage": "inapplicable",
-      "nonvacuous_witness": ""
+      "witness_coverage": "inapplicable"
     }
   ],
   "footgun_signoffs": [
     {
       "declaration": "SmithConjecture35.permEZ_power_polynomial",
       "kind": "nat_truncating_sub",
-      "justification": "Harmless. With 1 <= m <= n and k in range(n - m + 1), so k <= n - m: n - m and m - 1 do not truncate; n - m + 1 - k is at least 1; and n - 1 - k is at least m - 1, hence nonnegative. Every natural-number subtraction equals the integer one."
+      "justification": "The hypotheses give 1 <= m <= n and the sum gives k <= n - m. Hence n - m, n - m + 1 - k (at least 1), n - 1 - k (at least m - 1) and m - 1 are all ordinary differences and nothing truncates."
     },
     {
       "declaration": "SmithConjecture35.smith_prop_32",
       "kind": "nat_truncating_sub",
-      "justification": "Harmless. With 1 <= m <= n, the differences n - m, n - 1 and m - 1 are all nonnegative, so every natural-number subtraction equals the integer one."
+      "justification": "The hypotheses 1 <= m and m <= n make n - m, n - 1 and m - 1 ordinary differences, so nothing truncates."
     },
     {
       "declaration": "SmithConjecture35.two_block_cancellation",
       "kind": "nat_truncating_sub",
-      "justification": "Harmless: the statement contains no natural-number subtraction. Both minus signs act on permEZ values, which are integers, so this is ordinary integer subtraction. The extracted footgun list does not flag this declaration; it is signed off here for completeness."
+      "justification": "Reported by the text scan only, not by the kernel scan. Both subtractions are between values of permEZ, which are integers, so no natural-number subtraction occurs."
     }
   ],
-  "domain_model_checks": [
-    {
-      "decl": "SmithConjecture35.directSum",
-      "discipline": "pure-math",
-      "canonical_reference": "Standard direct sum of permutations, as stated in the claims ledger, setting item 2",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "notes": "The first summand acts on the first m positions and the second acts on the rest, shifted up by m, in both positions and values. Empty summands are allowed."
-    },
-    {
-      "decl": "SmithConjecture35.permPow",
-      "discipline": "pure-math",
-      "canonical_reference": "Iterated direct sum, as stated in the claims ledger, setting item 2",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "notes": "Defined by the same recursion as the source: the zeroth power is empty and each step appends one copy on the right. The length is l * k. This is not a power under composition."
-    },
-    {
-      "decl": "SmithConjecture35.IsSumIndecomposable",
-      "discipline": "pure-math",
-      "canonical_reference": "Standard sum-indecomposability, as stated in the claims ledger, setting item 3",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "notes": "Requires positive length and excludes every proper nonempty prefix mapped into itself. The empty permutation is excluded and length 1 is included. Claim C6 states the equivalence with the direct-sum form."
-    },
-    {
-      "decl": "SmithConjecture35.AdjStep",
-      "discipline": "pure-math",
-      "canonical_reference": "Jason P. Smith, arXiv:1506.04406v3, Definition 1, as restated in the claims ledger",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "notes": "Positions i and i + 1 with values differing by 1 in either direction. Only addition is used, so nothing truncates. By injectivity a +1 step cannot be followed by a -1 step, or the reverse, so connected components are monotone runs."
-    },
-    {
-      "decl": "SmithConjecture35.IsRightmostSupport",
-      "discipline": "pure-math",
-      "canonical_reference": "Jason P. Smith, arXiv:1506.04406v3, Definitions 3, 6 and 8, as restated in the claims ledger",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "notes": "The set is the exact image of a strictly increasing, order-preserving occurrence and is closed to the right along adjacency steps, so it meets each run in a suffix. A strictly increasing map is determined by its image, so counting sets equals counting occurrences."
-    },
-    {
-      "decl": "SmithConjecture35.rightmostSupports",
-      "discipline": "pure-math",
-      "canonical_reference": "Jason P. Smith, arXiv:1506.04406v3, Definitions 3, 6 and 8, as restated in the claims ledger",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "notes": "The finite set of all position sets satisfying the rightmost-support condition; filtering the full power set omits nothing."
-    },
-    {
-      "decl": "SmithConjecture35.permEZ",
-      "discipline": "pure-math",
-      "canonical_reference": "Jason P. Smith, arXiv:1506.04406v3, displayed definition of EZ on p. 8, as restated in the claims ledger",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "notes": "The signed sum over families of rightmost supports whose union is every position. The value for a nonempty pattern in the empty permutation is 1, as the source states; the value for two empty permutations is 0, which follows from the same formula."
-    }
-  ]
+  "external_hypotheses": [],
+  "open_problems": []
 }

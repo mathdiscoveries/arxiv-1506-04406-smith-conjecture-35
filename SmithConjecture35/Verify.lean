@@ -10,9 +10,11 @@ public import SmithConjecture35
 /-!
 # Axiom Verification for `SmithConjecture35`
 
-Prints the exact axioms depended upon by all 74 explicitly declared public theorems and lemmas
-in `SmithConjecture35` (including all 6 compared theorems matching `Challenge.lean` and
-`comparator.json`). Only the three standard Lean axioms (`propext`, `Classical.choice`,
+Prints the exact axioms depended upon by the 74 explicitly listed public theorems and lemmas
+in `SmithConjecture35.Abstract` (26), `SmithConjecture35.PermPoset` (36), and
+`SmithConjecture35.Main` (12) (excluding the 25 public theorems and lemmas in
+`SmithConjecture35.Sanity`, and including all 6 compared theorems matching `Challenge.lean`
+and `comparator.json`). Only the three standard Lean axioms (`propext`, `Classical.choice`,
 `Quot.sound`) are permitted.
 -/
 

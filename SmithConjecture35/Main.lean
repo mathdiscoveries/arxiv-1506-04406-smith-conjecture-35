@@ -23,13 +23,17 @@ import SmithConjecture35.PermPoset
 # Main Theorems for `SmithConjecture35`
 
 Proves all 6 compared theorems in `Challenge.lean` and `comparator.json`:
-1. `two_block_cancellation` — the stronger two-block cancellation identity `(1)` for `|λ| ≥ 2`.
+1. `two_block_cancellation` — two-block cancellation identity for sum-indecomposable `α, λ` with
+   `|λ| ≥ 2` and arbitrary (possibly empty) `β, π`.
 2. `smith_conjecture_35` — Conjecture 35 of Jason P. Smith (`arXiv:1506.04406v3`, p. 16) for
    all positive exponents `m, n ≥ 1` (covering both `|λ| ≥ 2` and `|λ| = 1`).
-3. `permEZ_power_polynomial` — exact closed-form polynomial in `EZ(α, λ)` for `|λ| ≥ 2`, `1 ≤ m ≤ n`.
-4. `smith_prop_32` — Smith's Proposition 32 formula for `EZ(λ^m, λ^n)`.
-5. `position_avoidance_dual` — the position-avoidance dual `(2)`.
-6. `isSumIndecomposable_iff_no_directSum` — equivalence with direct-sum non-decomposability.
+3. `permEZ_power_polynomial` — exact closed-form polynomial in `EZ(α, λ)` for sum-indecomposable
+   `α, λ` with `|λ| ≥ 2` and `1 ≤ m ≤ n`.
+4. `smith_prop_32` — Smith's Proposition 32 formula for `EZ(λ^m, λ^n)` for sum-indecomposable `λ`
+   with `|λ| ≥ 2` and `1 ≤ m ≤ n`.
+5. `position_avoidance_dual` — the position-avoidance dual.
+6. `isSumIndecomposable_iff_no_directSum` — equivalence of `IsSumIndecomposable π` (for `π ∈ S_n`)
+   with `n > 0` and non-decomposability as a direct sum of two nonempty permutations.
 -/
 
 @[expose] public section
@@ -38,7 +42,7 @@ open scoped Classical
 
 namespace SmithConjecture35
 
-/-- **Claim 5 (Position-Avoidance Dual `(2)`):** For all permutations `σ, π`,
+/-- **Claim 5 (Position-Avoidance Dual):** For all permutations `σ, π`,
 `EZ(σ, π) = ∑ (-1)^|Fin n \ U|` over subsets `U ⊆ Fin n` containing no rightmost support of `σ`. -/
 theorem position_avoidance_dual {k n : ℕ}
     (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)) :
@@ -72,7 +76,9 @@ theorem permEZ_one_block_rec {l b t : ℕ}
   exact Abstract.EZ_plain_step (permFam β π) (permFam (directSum lam β) π)
     (fits_directSum_right lam β π)
 
-/-- Inner one-block recurrence: `EZ(α ⊕ (λ ⊕ β), λ ⊕ π) = EZ(α, λ) * (EZ(α ⊕ (λ ⊕ β), π) - EZ(λ ⊕ β, π))`. -/
+/-- Inner one-block recurrence: for sum-indecomposable `α, λ` with `|λ| ≥ 2` and arbitrary
+(possibly empty) `β, π`,
+`EZ(α ⊕ (λ ⊕ β), λ ⊕ π) = EZ(α, λ) * (EZ(α ⊕ (λ ⊕ β), π) - EZ(λ ⊕ β, π))`. -/
 theorem permEZ_inner_rec {a l b t : ℕ}
     (α : Equiv.Perm (Fin a)) (lam : Equiv.Perm (Fin l))
     (β : Equiv.Perm (Fin b)) (π : Equiv.Perm (Fin t))
@@ -86,7 +92,7 @@ theorem permEZ_inner_rec {a l b t : ℕ}
     (permFam (directSum α (directSum lam β)) π)
     (fits_directSum_right α (directSum lam β) π)
 
-/-- **Claim 1 (Two-Block Cancellation Identity `(1)`):** For sum-indecomposable `α`,
+/-- **Claim 1 (Two-Block Cancellation Identity):** For sum-indecomposable `α`,
 sum-indecomposable `λ` with `|λ| ≥ 2`, and arbitrary (possibly empty) `β, π`, putting
 `q = λ ⊕ β` and `p = α ⊕ q` gives
 `EZ(p, α ⊕ (λ ⊕ π)) - EZ(q, λ ⊕ π) = EZ(α, λ) * (EZ(q, π) - EZ(p, π))`. -/

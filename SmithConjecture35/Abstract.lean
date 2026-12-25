@@ -337,7 +337,8 @@ theorem EZ_plain_step [Fintype V] [Nonempty V] [Fintype W]
   simp_rw [hinner]
   rw [alt_sub, ← dual, ← dual]
 
-/-- Generalized two-block cancellation identity `(1)` for arbitrary (possibly nonzero) `EZ e`. -/
+/-- Generalized two-block cancellation identity for finite `U, V, W` with `U, V` nonempty,
+arbitrary (possibly nonzero) `EZ e`, and `∀ s, Fits p s → Fits q s`. -/
 theorem cancellation_general (U : Type) [Fintype U] [Nonempty U]
     [Fintype V] [Nonempty V] [Fintype W] (e : Fam V) (b q p : Fam W)
     (suffix : ∀ s, Fits p s → Fits q s) :
@@ -365,8 +366,8 @@ theorem cancellation_general (U : Type) [Fintype U] [Nonempty U]
   rw [alt_sub, alt_mul_left, alt_sub, ← dual, ← dual]
   ring
 
-/-- Prefix-block rigidity: prepending a mandatory full block `U` to a nonempty family `q`
-preserves `EZ` whenever `W` is nonempty. -/
+/-- Prefix-block rigidity: for nonempty finite types `U` and `W` and any family `q : Fam W`
+(whose index type may be empty), prepending a mandatory full block `U` preserves `EZ`. -/
 theorem EZ_prepend_full [Fintype U] [Nonempty U] [Fintype W] [Nonempty W] (q : Fam W) :
     EZ (join (allPos U) q) = EZ q := by
   rw [dual, dual, flipSplit]

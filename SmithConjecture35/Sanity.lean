@@ -22,8 +22,9 @@ public import SmithConjecture35
 Provides:
 1. Named hypothesis-satisfiability witnesses for the 4 conditional compared theorems in
    `Challenge.lean` (plus binder-inhabitation checks for the 2 unconditional theorems),
-   including the nontrivial non-single-block `EZ(21, 2413) = 0` pair (`perm21`, `perm2413`)
-   where `rightmostSupports perm21 perm2413` has 3 distinct supports covering all 4 positions.
+   including the sum-indecomposable pair (`perm21`, `perm2413`) with `EZ(21, 2413) = 0`, where
+   `rightmostSupports perm21 perm2413` has 3 distinct supports covering all 4 positions (not
+   single-block in Smith's `arXiv:1506.04406v3`, Definition 26 sense of an uncovered position).
 2. Affirmative and negative definition calibration tests for all 7 specification definitions
    (`directSum`, `permPow`, `IsSumIndecomposable`, `AdjStep`, `IsRightmostSupport`,
    `rightmostSupports`, `permEZ`).

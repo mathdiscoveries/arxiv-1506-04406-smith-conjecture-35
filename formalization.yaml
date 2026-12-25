@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Proof of Smith's Conjecture 35 via a Two-Block Cancellation Identity for the Permutation Poset EZ Invariant (arXiv:1506.04406)"
-  description: "Standalone pure-kernel Lean 4.35 + Mathlib formalization proving Conjecture 35 of Jason P. Smith (arXiv:1506.04406v3, p. 16) on the permutation pattern poset EZ invariant, unconditionally verifying 3 main theorems and 3 supporting results (6 compared declarations, all proved in the Lean 4 library using standard axioms only). For sum-indecomposable permutations alpha and lambda with |lambda| >= 2 and arbitrary beta, pi, putting q = lambda + beta and p = alpha + q gives EZ(p, alpha + lambda + pi) - EZ(q, lambda + pi) = EZ(alpha, lambda) * (EZ(q, pi) - EZ(p, pi)). Setting EZ(alpha, lambda) = 0 and handling |lambda| = 1 separately settles Smith's Conjecture 35, EZ(alpha + lambda^m, alpha + lambda^n) = EZ(lambda^m, lambda^n), for all positive m, n. A one-block recurrence re-proves Smith's Proposition 32, which with the two-block identity and an inner-block recurrence gives an exact polynomial in EZ(alpha, lambda). No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1506-04406-smith-conjecture-35"
+  description: "Standalone pure-kernel Lean 4.35 + Mathlib formalization proving Conjecture 35 of Jason P. Smith (arXiv:1506.04406v3, p. 16) on the permutation pattern poset EZ invariant, unconditionally verifying 3 main theorems and 3 supporting results (6 compared declarations, all proved in the Lean 4 library using standard axioms only). For sum-indecomposable permutations alpha and lambda with |lambda| >= 2 and arbitrary beta, pi (+ is direct sum, lambda^m the sum of m copies), putting q = lambda + beta and p = alpha + q gives EZ(p, alpha + lambda + pi) - EZ(q, lambda + pi) = EZ(alpha, lambda) * (EZ(q, pi) - EZ(p, pi)). Setting EZ(alpha, lambda) = 0 and handling |lambda| = 1 separately settles Smith's Conjecture 35, EZ(alpha + lambda^m, alpha + lambda^n) = EZ(lambda^m, lambda^n), for all positive m, n. A one-block recurrence re-proves Smith's Proposition 32, which with the two-block identity and an inner-block recurrence gives an exact polynomial in EZ(alpha, lambda). No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1506-04406-smith-conjecture-35"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -24,34 +24,34 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: "Companion research finding. All 3 main theorems and 3 supporting results (6 compared declarations; zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. No prior proof was found in the searches logged. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1506-04406-smith-conjecture-35."
-  - title: "A Formula for the Mobius Function of the Permutation Poset Based on a Topological Decomposition"
+  - title: "A Formula for the Möbius function of the Permutation Poset Based on a Topological Decomposition"
     authors:
       - "Jason P. Smith"
     id: "arxiv:1506.04406"
     type: paper
-    location: "https://arxiv.org/abs/1506.04406"
+    location: "https://arxiv.org/abs/1506.04406v3"
     relationship: independently-proves
     author_endorsement: not-contacted
-    note: "Open-access preprint arXiv:1506.04406v3 (22 May 2017, PDF and LaTeX source read in full): introduces Conjecture 35 (p. 16), the open problem settled here, along with Definitions 1, 3, 6, 8, the displayed definition of EZ (p. 8), Definition 26, Proposition 27, Definition 28, and Propositions 32-34; the paper proves Proposition 32 (p. 15), which this Lean 4 package independently re-proves by induction from a one-block recurrence."
-  - title: "On the Mobius Function and Topology of the Permutation Poset"
+    note: "Open-access preprint arXiv:1506.04406v3 (22 May 2017, PDF and LaTeX source read in full): states Conjecture 35 (p. 16), the open problem settled here, and Definitions 1, 3, 6, 8, the displayed definition of EZ (p. 8), Definition 26, Proposition 27, Definition 28, and Propositions 32-34; the paper proves Proposition 32 (p. 15), which this Lean 4 package independently re-proves by induction from a one-block recurrence. In v1 and v2 the number 35 labels a different conjecture, on several sequences of equal components, which this package does not address. Journal edition: Advances in Applied Mathematics 91 (2017), 98-114, doi:10.1016/j.aam.2017.06.002 (not read)."
+  - title: "On the Möbius Function and Topology of the Permutation Poset"
     authors:
       - "Jason P. Smith"
     id: "doi:10.48730/vddr-1818"
     type: other
     location: "https://doi.org/10.48730/vddr-1818"
     relationship: background
-    note: "PhD thesis, University of Strathclyde (2015), open-access Strathclyde STAX PDF read directly: contains Definition 101, Propositions 102, 107, and 108, and Conjecture 110, whereas Conjecture 35 is introduced in arXiv:1506.04406v3."
-  - title: "A Formula for the Mobius Function of the Permutation Poset Based on a Topological Decomposition (FPSAC 2016)"
+    note: "PhD thesis, University of Strathclyde (2015), open-access Strathclyde STAX PDF read directly: contains Definition 101 and Proposition 102 (Definition 26 and Proposition 27 of arXiv:1506.04406v3), Proposition 107 (Proposition 32 there, with the same proof), Proposition 108, and Conjecture 110, whereas Conjecture 35 is introduced in arXiv:1506.04406v3."
+  - title: "A Formula for the Möbius Function of the Permutation Poset Based on a Topological Decomposition"
     authors:
       - "Jason P. Smith"
     id: "doi:10.46298/dmtcs.6376"
     type: paper
     location: "https://doi.org/10.46298/dmtcs.6376"
     relationship: background
-    note: "Discrete Mathematics & Theoretical Computer Science (FPSAC 2016 Proceedings) (2020); diamond open-access PDF read directly."
-  - title: "The Mobius function of the permutation pattern poset"
+    note: "DMTCS Proceedings vol. BC, 28th FPSAC (2016), 1099-1110; DOI record dated 2020; open-access PDF read directly."
+  - title: "The Möbius function of the permutation pattern poset"
     authors:
-      - "Einar Steingrimsson"
+      - "Einar Steingrímsson"
       - "Bridget Eileen Tenner"
     id: "arxiv:0902.4011"
     type: paper
@@ -61,13 +61,13 @@ sources:
   - title: "On the topology of the permutation pattern poset"
     authors:
       - "Peter R. W. McNamara"
-      - "Einar Steingrimsson"
+      - "Einar Steingrímsson"
     id: "arxiv:1305.5569"
     type: paper
     location: "https://doi.org/10.1016/j.jcta.2015.02.009"
     relationship: background
     note: "Journal of Combinatorial Theory, Series A 134 (2015), 1-35, arXiv:1305.5569v2, doi:10.1016/j.jcta.2015.02.009 (open-access preprint read directly)."
-  - title: "On the Mobius Function and Topology of General Pattern Posets"
+  - title: "On the Möbius Function and Topology of General Pattern Posets"
     authors:
       - "Jason P. Smith"
     id: "arxiv:1705.08676"
@@ -75,7 +75,7 @@ sources:
     location: "https://arxiv.org/abs/1705.08676"
     relationship: background
     note: "Open-access preprint arXiv:1705.08676v2 (7 June 2018) read directly."
-  - title: "The Mobius function of permutations with an indecomposable lower bound"
+  - title: "The Möbius function of permutations with an indecomposable lower bound"
     authors:
       - "Robert Brignall"
       - "David Marchant"
@@ -84,19 +84,19 @@ sources:
     location: "https://doi.org/10.1016/j.disc.2018.02.012"
     relationship: background
     note: "Discrete Mathematics 341 (2018), no. 5, 1380-1391, arXiv:1710.03122v2, doi:10.1016/j.disc.2018.02.012 (open-access preprint read directly)."
-  - title: "On the Mobius function of permutations under the pattern containment order"
+  - title: "On the Möbius function of permutations under the pattern containment order"
     authors:
       - "David Marchant"
     id: "arxiv:2012.13795"
     type: other
     location: "https://arxiv.org/abs/2012.13795"
     relationship: background
-    note: "PhD thesis, The Open University (2020), doi:10.21954/ou.ro.00011477; source TeX read directly (surveys Smith's EZ formula without resolving Conjecture 35)."
+    note: "PhD thesis, The Open University (2020), doi:10.21954/ou.ro.00011477; the section of the source TeX that surveys Smith's EZ formula was read directly; it does not resolve Conjecture 35."
 
 related_formalizations: []
 
 status:
-  scope: "Standalone pure-kernel Lean 4.35 + Mathlib formalization of Smith's permutation-poset EZ invariant and resolution of Conjecture 35 (arXiv:1506.04406v3, p. 16), proving the 3 main theorems and 3 supporting results (6 compared declarations in comparator.json) unconditionally (zero external Lean barriers; SmithConjecture35/Verify.lean checks axioms on all 74 explicitly declared public theorems and lemmas; SmithConjecture35/Sanity.lean provides 6 hypothesis-satisfiability checks—4 conditional witnesses and 2 binder-inhabitation checks—plus 14 affirmative/negative calibration tests covering all 7 specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean intentionally holds 6 Palomar Comparator sorry placeholders)."
+  scope: "Standalone pure-kernel Lean 4.35 + Mathlib formalization of Smith's permutation-poset EZ invariant and resolution of Conjecture 35 (arXiv:1506.04406v3, p. 16), proving the 3 main theorems and 3 supporting results (6 compared declarations in comparator.json) unconditionally (zero external Lean barriers; SmithConjecture35/Verify.lean checks axioms on the 74 explicitly listed theorems and lemmas, all the public ones declared in Abstract.lean, PermPoset.lean and Main.lean; SmithConjecture35/Sanity.lean provides 6 hypothesis-satisfiability checks—4 conditional witnesses and 2 binder-inhabitation checks—plus 14 affirmative/negative calibration tests covering all 7 specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean intentionally holds 6 Palomar Comparator sorry placeholders)."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -106,7 +106,7 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build, SmithConjecture35/Verify.lean axiom checks, and SmithConjecture35/Sanity.lean witness checks on Solution.lean and the proved library, while Challenge.lean holds 6 Palomar Comparator sorry placeholders) and automated statement-fidelity checking recorded in SmithConjecture35/fidelity.json; raw prompt and session transcripts are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build, SmithConjecture35/Verify.lean axiom checks, and SmithConjecture35/Sanity.lean witness checks on Solution.lean and the proved library, while Challenge.lean holds 6 Palomar Comparator sorry placeholders) and automated statement-fidelity checking recorded in SmithConjecture35/fidelity.json; the public package does not name the AI models used; raw prompt and session transcripts are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -116,13 +116,13 @@ automation:
   notes: "Generated and checked by AI systems. Role split: the human author handled problem selection, workflow operation, and release curation without manually authoring or refereeing the proofs; AI systems handled proof discovery, Lean 4 formalization, and automated statement-fidelity checking documented in SmithConjecture35/fidelity.json, while the Lean 4.35.0 kernel (via lake build and SmithConjecture35/Verify.lean) performed mechanical proof checking (with Palomar Comparator verification running after submission). Raw prompt and session transcripts are unrecorded in this archive. No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "None on the mathematical content of Smith's Definitions 1, 3, 6, 8, displayed definition of EZ (p. 8), Definition 28, Proposition 32, and Conjecture 35 (arXiv:1506.04406v3). Permutations are indexed on Fin n (0-based) rather than {1, ..., n} (1-based), which is order-isomorphic. Theorem smith_conjecture_35 is proved for all positive m, n >= 1 (strictly subsuming 1 <= m <= n). All 3 main theorems and 3 supporting results (6 compared declarations) are proved unconditionally in pure-kernel Lean 4.35 with zero external Lean barriers."
+  divergences: "None on the mathematical content of Smith's Definitions 1, 3, 6, 8, displayed definition of EZ (p. 8), Definition 28, Proposition 32, and Conjecture 35 (arXiv:1506.04406v3). Permutations are indexed on Fin n (0-based) rather than {1, ..., n} (1-based), which is order-isomorphic. Smith defines embeddings for sigma <= pi and gives no value of EZ for an empty permutation; here EZ is defined by the same formula for every pair, empty permutations included (1 for a nonempty pattern in the empty permutation, 0 for the empty pattern in any permutation, 0 when the pattern does not occur in a nonempty host). For |lambda| = 1 the hypothesis EZ(alpha, lambda) = 0 holds only when alpha does not occur in lambda, and there the conclusion is Smith's Proposition 34 (p. 16). The exponent in smith_prop_32 is written n - m + 1 where Smith prints n - m - 1; the two have the same parity. Theorem smith_conjecture_35 is proved for all positive m, n >= 1 (strictly subsuming 1 <= m <= n). All 3 main theorems and 3 supporting results (6 compared declarations) are proved unconditionally in pure-kernel Lean 4.35 with zero external Lean barriers."
 
 review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Verified by a full-kernel Lean 4.35.0 build covering the 3 main theorems and 3 supporting results (6 compared declarations) in Solution.lean / comparator.json, 74 standalone #print axioms queries in SmithConjecture35/Verify.lean (6 compared, 68 additional supporting), and 20 SmithConjecture35/Sanity.lean theorems (6 hypothesis-satisfiability checks: 4 conditional witnesses and 2 binder-inhabitation checks, plus 14 affirmative/negative calibration tests), with zero sorry outside Challenge.lean's 6 specification placeholders, zero native_decide, and standard axioms only. An automated statement-fidelity assessment by AI systems mapped and compared all 6 formal declarations and all 7 specification definitions against the informal mathematical statements, checked all 4 conditional witnesses and 14 calibration tests, and signed off all 3 flagged arithmetic checks, as documented in SmithConjecture35/fidelity.json (Blocking reds: 0). Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+  notes: "Verified by a full-kernel Lean 4.35.0 build covering the 3 main theorems and 3 supporting results (6 compared declarations) in Solution.lean / comparator.json, 74 standalone #print axioms queries in SmithConjecture35/Verify.lean (6 compared, 68 additional supporting), and 20 SmithConjecture35/Sanity.lean theorems (6 hypothesis-satisfiability checks: 4 conditional witnesses and 2 binder-inhabitation checks, plus 14 affirmative/negative calibration tests), with zero sorry outside Challenge.lean's 6 specification placeholders, zero native_decide, and standard axioms only. An automated statement-fidelity assessment by AI systems mapped and compared all 6 formal declarations against the informal mathematical statements, recorded a nonvacuous witness for each of the 4 conditional theorems, and signed off 3 arithmetic entries, as documented in SmithConjecture35/fidelity.json (Blocking reds: 0). The 14 calibration tests are the theorems named sanity_* in SmithConjecture35/Sanity.lean; receipt.json also counts the 5 helper lemmas of that file. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "SmithConjecture35"
@@ -136,6 +136,6 @@ alignment:
     - name: "smith_prop_32"
       informal: "Smith's Proposition 32 (arXiv:1506.04406v3, p. 15): for sum-indecomposable lambda with |lambda| >= 2 and 1 <= m <= n, EZ(lambda^m, lambda^n) = (-1)^{n-m+1} C(n - 1, m - 1)."
     - name: "position_avoidance_dual"
-      informal: "Position-avoidance dual: for all permutations sigma and pi, EZ(sigma, pi) equals the sum of (-1)^{|Fin n \ U|} over all subsets U of Fin n containing no rightmost support of sigma in pi."
+      informal: "Position-avoidance dual: for all permutations sigma and pi, EZ(sigma, pi) equals the sum of (-1)^{|complement of U in Fin n|} over all subsets U of Fin n containing no rightmost support of sigma in pi."
     - name: "isSumIndecomposable_iff_no_directSum"
       informal: "A permutation pi of Fin n satisfies IsSumIndecomposable pi if and only if n > 0 and pi is not equal (up to Fin.cast) to a direct sum of two nonempty permutations."

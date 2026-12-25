@@ -26,7 +26,8 @@ public import SmithConjecture35.Abstract
 
 Connects the permutation-poset definitions (`directSum`, `permPow`, `IsSumIndecomposable`,
 `AdjStep`, `IsRightmostSupport`, `permEZ`) to `SmithConjecture35.Abstract`, proving:
-1. Order-isomorphism invariance and exact equivalence of `permEZ` with `Abstract.EZ`.
+1. Congruence of `permEZ` under equal-size `Fin.cast` value agreement and exact equality of
+   `permEZ` with `Abstract.EZ`.
 2. Direct-sum characterization of `IsSumIndecomposable`.
 3. Non-straddling of sum-indecomposable occurrences across direct-sum cuts.
 4. Non-crossing of `AdjStep` across cuts adjacent to a nontrivial sum-indecomposable block.
@@ -436,7 +437,7 @@ theorem position_avoidance_dual_aux {k n : ℕ}
     rw [hprod s]
     simp [Abstract.ind, hna]
 
-/-! ### 4. Order-isomorphism invariance of `permEZ` -/
+/-! ### 4. Equal-size `Fin.cast` congruence and base cases of `permEZ` -/
 
 lemma permEZ_congr {k₁ k₂ n₁ n₂ : ℕ}
     {σ₁ : Equiv.Perm (Fin k₁)} {σ₂ : Equiv.Perm (Fin k₂)}
@@ -1634,7 +1635,7 @@ lemma fits_singleton_prefix {a m n : ℕ}
     · rcases Finset.mem_map.mp hxR with ⟨j, hj, rfl⟩
       exact hcov₂ j hj
 
-/-! ### 10. Direct-sum associativity & `permPow` left-peeling equivalences -/
+/-! ### 10. Pointwise left-peeling identity for `permPow` along `Fin.cast` -/
 
 lemma permPow_succ_left_eq {l : ℕ} (lam : Equiv.Perm (Fin l)) (k : ℕ)
     (i : Fin (l * (k + 1))) :

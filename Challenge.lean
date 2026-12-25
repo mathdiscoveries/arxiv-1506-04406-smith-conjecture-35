@@ -18,12 +18,16 @@ public import Mathlib.Logic.Equiv.Fin.Basic
 Standalone Lean 4 specification (definitions verbatim as in `SmithConjecture35/Defs.lean`,
 matched by `Solution.lean` via `comparator.json`) of Jason P. Smith's permutation-poset
 `EZ` invariant and the resolution of Conjecture 35 (`arXiv:1506.04406v3`, p. 16):
-- `two_block_cancellation`: the general two-block identity `(1)` for `|λ| ≥ 2` and arbitrary `β, π`.
+- `two_block_cancellation`: the general two-block identity for sum-indecomposable `α, λ` with
+  `|λ| ≥ 2` and arbitrary (possibly empty) `β, π`.
 - `smith_conjecture_35`: Conjecture 35 for all positive `m, n` (covering both `|λ| ≥ 2` and `|λ| = 1`).
-- `permEZ_power_polynomial`: exact closed-form polynomial in `EZ(α, λ)` for `|λ| ≥ 2` and `1 ≤ m ≤ n`.
-- `smith_prop_32`: Smith's Proposition 32 formula for `EZ(λ^m, λ^n)` (`|λ| ≥ 2`, `1 ≤ m ≤ n`).
-- `position_avoidance_dual`: the position-avoidance dual `(2)` for `permEZ`.
-- `isSumIndecomposable_iff_no_directSum`: equivalence of `IsSumIndecomposable` with non-decomposability.
+- `permEZ_power_polynomial`: exact closed-form polynomial in `EZ(α, λ)` for sum-indecomposable
+  `α, λ` with `|λ| ≥ 2` and `1 ≤ m ≤ n`.
+- `smith_prop_32`: Smith's Proposition 32 formula for `EZ(λ^m, λ^n)` for sum-indecomposable `λ`
+  with `|λ| ≥ 2` and `1 ≤ m ≤ n`.
+- `position_avoidance_dual`: the position-avoidance dual for `permEZ`.
+- `isSumIndecomposable_iff_no_directSum`: equivalence of `IsSumIndecomposable π` (for `π ∈ S_n`)
+  with `n > 0` and non-decomposability as a direct sum of two nonempty permutations.
 -/
 
 @[expose] public section
@@ -77,7 +81,7 @@ noncomputable def permEZ {k n : ℕ} (σ : Equiv.Perm (Fin k))
       (fun C => ∀ x : Fin n, ∃ S ∈ C, x ∈ S),
     (-1 : ℤ) ^ C.card
 
-/-- **Claim 1 (Two-Block Cancellation Identity `(1)`):** For sum-indecomposable `α`,
+/-- **Claim 1 (Two-Block Cancellation Identity):** For sum-indecomposable `α`,
 sum-indecomposable `λ` with `|λ| ≥ 2`, and arbitrary (possibly empty) `β, π`, putting
 `q = λ ⊕ β` and `p = α ⊕ q` gives
 `EZ(p, α ⊕ (λ ⊕ π)) - EZ(q, λ ⊕ π) = EZ(α, λ) * (EZ(q, π) - EZ(p, π))`. -/
@@ -122,7 +126,7 @@ theorem smith_prop_32 {l : ℕ}
       (-1 : ℤ) ^ (n - m + 1) * ((Nat.choose (n - 1) (m - 1) : ℕ) : ℤ) := by
   sorry
 
-/-- **Claim 5 (Position-Avoidance Dual `(2)`):** For all permutations `σ, π`,
+/-- **Claim 5 (Position-Avoidance Dual):** For all permutations `σ, π`,
 `EZ(σ, π) = ∑ (-1)^|Fin n \ U|` over subsets `U ⊆ Fin n` containing no rightmost support of `σ`. -/
 theorem position_avoidance_dual {k n : ℕ}
     (σ : Equiv.Perm (Fin k)) (π : Equiv.Perm (Fin n)) :
