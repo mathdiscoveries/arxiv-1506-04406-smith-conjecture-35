@@ -32,7 +32,7 @@ sources:
     location: "https://arxiv.org/abs/1506.04406"
     relationship: independently-proves
     author_endorsement: not-contacted
-    note: "Open-access preprint arXiv:1506.04406v3 (22 May 2017, PDF and LaTeX source read in full): introduces Conjecture 35 (p. 16), the open problem settled here, along with Definitions 1, 3, 6, 8, the displayed definition of EZ (p. 8), Definition 26, Proposition 27, Definition 28, and Propositions 32-34; this Lean 4 package independently re-proves Proposition 32 from its two-block cancellation identity."
+    note: "Open-access preprint arXiv:1506.04406v3 (22 May 2017, PDF and LaTeX source read in full): introduces Conjecture 35 (p. 16), the open problem settled here, along with Definitions 1, 3, 6, 8, the displayed definition of EZ (p. 8), Definition 26, Proposition 27, Definition 28, and Propositions 32-34; the paper proves Proposition 32 (p. 15), which this Lean 4 package independently re-proves from its two-block cancellation identity."
   - title: "On the Mobius Function and Topology of the Permutation Poset"
     authors:
       - "Jason P. Smith"
