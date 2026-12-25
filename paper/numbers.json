@@ -1,0 +1,1305 @@
+{
+  "checks": [
+    {
+      "detail": "0 mismatches across 1156 pairs of length <= 4",
+      "name": "dual_exhaustive_agreement",
+      "ok": true
+    },
+    {
+      "detail": "0 reverse-complement mismatches across 1156 pairs of length <= 4",
+      "name": "rc_invariance_le4",
+      "ok": true
+    },
+    {
+      "detail": "Smith Example 9: |E(132,413265)| = 4, EZ = 0",
+      "name": "smith_example_9",
+      "ok": true
+    },
+    {
+      "detail": "Smallest nontrivial pair (21, 2413): 3 rightmost supports, EZ = 0, nonempty cover",
+      "name": "witness_21_2413",
+      "ok": true
+    },
+    {
+      "detail": "Definition 26 split verified up to |lambda|<=7: 72992 single + 11375 SB-not-single + 5753 cancel = 90120 (range [-3, 3])",
+      "name": "census_def26_partition",
+      "ok": true
+    },
+    {
+      "detail": "EZ(21, 3527164) = -3",
+      "name": "rep_ez_neg3",
+      "ok": true
+    },
+    {
+      "detail": "EZ(321, 632541) = -2",
+      "name": "rep_ez_neg2",
+      "ok": true
+    },
+    {
+      "detail": "EZ(21, 21) = -1",
+      "name": "rep_ez_neg1",
+      "ok": true
+    },
+    {
+      "detail": "EZ(21, 2413) = 0",
+      "name": "rep_ez_zero_nontriv",
+      "ok": true
+    },
+    {
+      "detail": "EZ(21, 3142) = 0",
+      "name": "rep_ez_zero_nontriv2",
+      "ok": true
+    },
+    {
+      "detail": "EZ(231, 24513) = 0",
+      "name": "rep_ez_zero_nontriv3",
+      "ok": true
+    },
+    {
+      "detail": "EZ(1, 2413) = 1",
+      "name": "rep_ez_pos1",
+      "ok": true
+    },
+    {
+      "detail": "EZ(21, 426153) = 2",
+      "name": "rep_ez_pos2",
+      "ok": true
+    },
+    {
+      "detail": "EZ(231, 4627351) = 3",
+      "name": "rep_ez_pos3",
+      "ok": true
+    },
+    {
+      "detail": "EZ(1, 2413) = +1 gives EZ(1+2413, 1+2413^n) = [-1, 0, -1, 0] for n=1..4",
+      "name": "x_plus_one_alternating_zeros",
+      "ok": true
+    },
+    {
+      "detail": "843 two-block (42 nonzero RHS), 580 polynomial, and 39 first-order recurrence checks",
+      "name": "twoblock_and_poly_all_pass",
+      "ok": true
+    },
+    {
+      "detail": "326 Conjecture 35 checks including |lambda|=1 and m > n; 54 suffix empirical checks matched",
+      "name": "conjecture_35_all_pass",
+      "ok": true
+    },
+    {
+      "detail": "All 5 hypothesis-sharpness counterexamples verified",
+      "name": "sharpness_counterexamples",
+      "ok": true
+    },
+    {
+      "detail": "Simultaneously nonzero |EZ|=2,3 checks at host lengths 20, 21, 23, and 24",
+      "name": "high_complexity_ez2_ez3",
+      "ok": true
+    },
+    {
+      "detail": "A=21, B=24153: EZ(A,B) = -1, EZ(A+B, A^2+B^2) = -2 != -1",
+      "name": "unrestricted_multiblock_counterexample",
+      "ok": true
+    },
+    {
+      "detail": "Outward tenth-percent enclosure verified across |lambda|=4..7: 18.9% <= share <= 23.0%",
+      "name": "beyond_share_outward_enclosure",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "tbl_census_rows": "$2$ & $1$ & $1$ & $1$ & $0$ & $0$ & $0$ \\\\\n$3$ & $3$ & $6$ & $6$ & $0$ & $0$ & $0$ \\\\\n$4$ & $13$ & $50$ & $37$ & $5$ & $6$ & $2$ \\\\\n$5$ & $71$ & $508$ & $384$ & $50$ & $46$ & $28$ \\\\\n$6$ & $461$ & $6,125$ & $4,718$ & $688$ & $472$ & $247$ \\\\\n$7$ & $3,447$ & $85,922$ & $67,846$ & $10,632$ & $5,229$ & $2,215$ \\\\\n\\midrule\nTotal & $3,996$ & $92,612$ & $72,992$ & $11,375$ & $5,753$ & $2,492$ \\\\",
+    "tbl_sharpness_rows": "Thm.~\\ref{thm:two-block} & $|\\lambda| \\ge 2$ & $(1, 1, \\emptyset, 1)$ & $0$ & $1$ \\\\\nThm.~\\ref{thm:two-block} & $\\alpha$ indecomp. & $(12, 2413, \\emptyset, 2413)$ & $-1$ & $0$ \\\\\nThm.~\\ref{thm:two-block} & $\\lambda$ indecomp. & $(21, 2143, \\emptyset, 2143)$ & $-3$ & $-1$ \\\\\nThm.~\\ref{thm:conjecture-35} & $\\mathrm{EZ}(\\alpha,\\lambda)=0$ & $(21, 21;\\, m{=}1, n{=}2)$ & $2$ & $1$ \\\\\nThm.~\\ref{thm:conjecture-35} & $n \\ge 1$ & $(21, 2413;\\, m{=}1, n{=}0)$ & $0$ & $1$ \\\\"
+  },
+  "values": {
+    "beyond_prop33_share_pct": {
+      "auxiliary": false,
+      "key": "beyond_prop33_share_pct",
+      "note": "",
+      "ratio": null,
+      "raw": "19.0",
+      "tex": "19.0",
+      "word": null
+    },
+    "ce1_lhs": {
+      "auxiliary": true,
+      "key": "ce1_lhs",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "ce1_rhs": {
+      "auxiliary": true,
+      "key": "ce1_rhs",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "ce2_lhs": {
+      "auxiliary": true,
+      "key": "ce2_lhs",
+      "note": "",
+      "ratio": null,
+      "raw": "-1",
+      "tex": "-1",
+      "word": "minus one"
+    },
+    "ce2_rhs": {
+      "auxiliary": true,
+      "key": "ce2_rhs",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "ce3_lhs": {
+      "auxiliary": true,
+      "key": "ce3_lhs",
+      "note": "",
+      "ratio": null,
+      "raw": "-3",
+      "tex": "-3",
+      "word": "minus three"
+    },
+    "ce3_rhs": {
+      "auxiliary": true,
+      "key": "ce3_rhs",
+      "note": "",
+      "ratio": null,
+      "raw": "-1",
+      "tex": "-1",
+      "word": "minus one"
+    },
+    "ce4_lhs": {
+      "auxiliary": true,
+      "key": "ce4_lhs",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "ce4_rhs": {
+      "auxiliary": true,
+      "key": "ce4_rhs",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "ce5_lhs": {
+      "auxiliary": true,
+      "key": "ce5_lhs",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "ce5_rhs": {
+      "auxiliary": true,
+      "key": "ce5_rhs",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "conj35_checked": {
+      "auxiliary": false,
+      "key": "conj35_checked",
+      "note": "",
+      "ratio": null,
+      "raw": "326",
+      "tex": "326",
+      "word": "three hundred twenty-six"
+    },
+    "dual_exhaustive_pairs": {
+      "auxiliary": false,
+      "key": "dual_exhaustive_pairs",
+      "note": "",
+      "ratio": null,
+      "raw": "1156",
+      "tex": "1156",
+      "word": "one thousand one hundred fifty-six"
+    },
+    "ex9_ez": {
+      "auxiliary": false,
+      "key": "ex9_ez",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "ex9_supports": {
+      "auxiliary": false,
+      "key": "ex9_supports",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "hc_neg2_lhs": {
+      "auxiliary": true,
+      "key": "hc_neg2_lhs",
+      "note": "",
+      "ratio": null,
+      "raw": "-6",
+      "tex": "-6",
+      "word": "minus six"
+    },
+    "hc_neg3_lhs": {
+      "auxiliary": false,
+      "key": "hc_neg3_lhs",
+      "note": "",
+      "ratio": null,
+      "raw": "-12",
+      "tex": "-12",
+      "word": "minus twelve"
+    },
+    "hc_pos2_lhs": {
+      "auxiliary": true,
+      "key": "hc_pos2_lhs",
+      "note": "",
+      "ratio": null,
+      "raw": "-2",
+      "tex": "-2",
+      "word": "minus two"
+    },
+    "hc_pos3_lhs": {
+      "auxiliary": false,
+      "key": "hc_pos3_lhs",
+      "note": "",
+      "ratio": null,
+      "raw": "-6",
+      "tex": "-6",
+      "word": "minus six"
+    },
+    "hist_neg1": {
+      "auxiliary": true,
+      "key": "hist_neg1",
+      "note": "",
+      "ratio": null,
+      "raw": "1407",
+      "tex": "1407",
+      "word": "one thousand four hundred seven"
+    },
+    "hist_neg2": {
+      "auxiliary": true,
+      "key": "hist_neg2",
+      "note": "",
+      "ratio": null,
+      "raw": "70",
+      "tex": "70",
+      "word": "seventy"
+    },
+    "hist_neg3": {
+      "auxiliary": true,
+      "key": "hist_neg3",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "hist_other": {
+      "auxiliary": true,
+      "key": "hist_other",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "hist_pos1": {
+      "auxiliary": true,
+      "key": "hist_pos1",
+      "note": "",
+      "ratio": null,
+      "raw": "969",
+      "tex": "969",
+      "word": "nine hundred sixty-nine"
+    },
+    "hist_pos2": {
+      "auxiliary": true,
+      "key": "hist_pos2",
+      "note": "",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "hist_pos3": {
+      "auxiliary": true,
+      "key": "hist_pos3",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "hist_zero": {
+      "auxiliary": true,
+      "key": "hist_zero",
+      "note": "",
+      "ratio": null,
+      "raw": "90120",
+      "tex": "90{,}120",
+      "word": "ninety thousand one hundred twenty"
+    },
+    "indec_count_1": {
+      "auxiliary": true,
+      "key": "indec_count_1",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "indec_count_2": {
+      "auxiliary": true,
+      "key": "indec_count_2",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "indec_count_3": {
+      "auxiliary": true,
+      "key": "indec_count_3",
+      "note": "",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "indec_count_4": {
+      "auxiliary": true,
+      "key": "indec_count_4",
+      "note": "",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "indec_count_5": {
+      "auxiliary": true,
+      "key": "indec_count_5",
+      "note": "",
+      "ratio": null,
+      "raw": "71",
+      "tex": "71",
+      "word": "seventy-one"
+    },
+    "indec_count_6": {
+      "auxiliary": true,
+      "key": "indec_count_6",
+      "note": "",
+      "ratio": null,
+      "raw": "461",
+      "tex": "461",
+      "word": "four hundred sixty-one"
+    },
+    "indec_count_7": {
+      "auxiliary": true,
+      "key": "indec_count_7",
+      "note": "",
+      "ratio": null,
+      "raw": "3447",
+      "tex": "3447",
+      "word": "three thousand four hundred forty-seven"
+    },
+    "len2_beyond_prop33": {
+      "auxiliary": true,
+      "key": "len2_beyond_prop33",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "len2_ez0": {
+      "auxiliary": true,
+      "key": "len2_ez0",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "len2_nontriv": {
+      "auxiliary": true,
+      "key": "len2_nontriv",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "len2_nonzero": {
+      "auxiliary": true,
+      "key": "len2_nonzero",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "len2_pairs": {
+      "auxiliary": true,
+      "key": "len2_pairs",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "len2_sb_not_single": {
+      "auxiliary": true,
+      "key": "len2_sb_not_single",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "len2_single": {
+      "auxiliary": true,
+      "key": "len2_single",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "len2_single_def26": {
+      "auxiliary": true,
+      "key": "len2_single_def26",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "len3_beyond_prop33": {
+      "auxiliary": true,
+      "key": "len3_beyond_prop33",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "len3_ez0": {
+      "auxiliary": true,
+      "key": "len3_ez0",
+      "note": "",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "len3_nontriv": {
+      "auxiliary": true,
+      "key": "len3_nontriv",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "len3_nonzero": {
+      "auxiliary": true,
+      "key": "len3_nonzero",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "len3_pairs": {
+      "auxiliary": true,
+      "key": "len3_pairs",
+      "note": "",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "len3_sb_not_single": {
+      "auxiliary": true,
+      "key": "len3_sb_not_single",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "len3_single": {
+      "auxiliary": true,
+      "key": "len3_single",
+      "note": "",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "len3_single_def26": {
+      "auxiliary": true,
+      "key": "len3_single_def26",
+      "note": "",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "len4_beyond_prop33": {
+      "auxiliary": true,
+      "key": "len4_beyond_prop33",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "len4_ez0": {
+      "auxiliary": true,
+      "key": "len4_ez0",
+      "note": "",
+      "ratio": null,
+      "raw": "48",
+      "tex": "48",
+      "word": "forty-eight"
+    },
+    "len4_nontriv": {
+      "auxiliary": true,
+      "key": "len4_nontriv",
+      "note": "",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "len4_nontriv_count": {
+      "auxiliary": false,
+      "key": "len4_nontriv_count",
+      "note": "",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "len4_nonzero": {
+      "auxiliary": true,
+      "key": "len4_nonzero",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "len4_pairs": {
+      "auxiliary": true,
+      "key": "len4_pairs",
+      "note": "",
+      "ratio": null,
+      "raw": "50",
+      "tex": "50",
+      "word": "fifty"
+    },
+    "len4_sb_not_single": {
+      "auxiliary": true,
+      "key": "len4_sb_not_single",
+      "note": "",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "len4_single": {
+      "auxiliary": true,
+      "key": "len4_single",
+      "note": "",
+      "ratio": null,
+      "raw": "42",
+      "tex": "42",
+      "word": "forty-two"
+    },
+    "len4_single_def26": {
+      "auxiliary": true,
+      "key": "len4_single_def26",
+      "note": "",
+      "ratio": null,
+      "raw": "37",
+      "tex": "37",
+      "word": "thirty-seven"
+    },
+    "len5_beyond_prop33": {
+      "auxiliary": true,
+      "key": "len5_beyond_prop33",
+      "note": "",
+      "ratio": null,
+      "raw": "96",
+      "tex": "96",
+      "word": "ninety-six"
+    },
+    "len5_ez0": {
+      "auxiliary": true,
+      "key": "len5_ez0",
+      "note": "",
+      "ratio": null,
+      "raw": "480",
+      "tex": "480",
+      "word": "four hundred eighty"
+    },
+    "len5_nontriv": {
+      "auxiliary": true,
+      "key": "len5_nontriv",
+      "note": "",
+      "ratio": null,
+      "raw": "46",
+      "tex": "46",
+      "word": "forty-six"
+    },
+    "len5_nonzero": {
+      "auxiliary": true,
+      "key": "len5_nonzero",
+      "note": "",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "len5_pairs": {
+      "auxiliary": true,
+      "key": "len5_pairs",
+      "note": "",
+      "ratio": null,
+      "raw": "508",
+      "tex": "508",
+      "word": "five hundred eight"
+    },
+    "len5_sb_not_single": {
+      "auxiliary": true,
+      "key": "len5_sb_not_single",
+      "note": "",
+      "ratio": null,
+      "raw": "50",
+      "tex": "50",
+      "word": "fifty"
+    },
+    "len5_single": {
+      "auxiliary": true,
+      "key": "len5_single",
+      "note": "",
+      "ratio": null,
+      "raw": "434",
+      "tex": "434",
+      "word": "four hundred thirty-four"
+    },
+    "len5_single_def26": {
+      "auxiliary": true,
+      "key": "len5_single_def26",
+      "note": "",
+      "ratio": null,
+      "raw": "384",
+      "tex": "384",
+      "word": "three hundred eighty-four"
+    },
+    "len6_beyond_prop33": {
+      "auxiliary": true,
+      "key": "len6_beyond_prop33",
+      "note": "",
+      "ratio": null,
+      "raw": "1160",
+      "tex": "1160",
+      "word": "one thousand one hundred sixty"
+    },
+    "len6_ez0": {
+      "auxiliary": true,
+      "key": "len6_ez0",
+      "note": "",
+      "ratio": null,
+      "raw": "5878",
+      "tex": "5878",
+      "word": "five thousand eight hundred seventy-eight"
+    },
+    "len6_nontriv": {
+      "auxiliary": true,
+      "key": "len6_nontriv",
+      "note": "",
+      "ratio": null,
+      "raw": "472",
+      "tex": "472",
+      "word": "four hundred seventy-two"
+    },
+    "len6_nonzero": {
+      "auxiliary": true,
+      "key": "len6_nonzero",
+      "note": "",
+      "ratio": null,
+      "raw": "247",
+      "tex": "247",
+      "word": "two hundred forty-seven"
+    },
+    "len6_pairs": {
+      "auxiliary": true,
+      "key": "len6_pairs",
+      "note": "",
+      "ratio": null,
+      "raw": "6125",
+      "tex": "6125",
+      "word": "six thousand one hundred twenty-five"
+    },
+    "len6_sb_not_single": {
+      "auxiliary": true,
+      "key": "len6_sb_not_single",
+      "note": "",
+      "ratio": null,
+      "raw": "688",
+      "tex": "688",
+      "word": "six hundred eighty-eight"
+    },
+    "len6_single": {
+      "auxiliary": true,
+      "key": "len6_single",
+      "note": "",
+      "ratio": null,
+      "raw": "5406",
+      "tex": "5406",
+      "word": "five thousand four hundred six"
+    },
+    "len6_single_def26": {
+      "auxiliary": true,
+      "key": "len6_single_def26",
+      "note": "",
+      "ratio": null,
+      "raw": "4718",
+      "tex": "4718",
+      "word": "four thousand seven hundred eighteen"
+    },
+    "len7_beyond_prop33": {
+      "auxiliary": true,
+      "key": "len7_beyond_prop33",
+      "note": "",
+      "ratio": null,
+      "raw": "15861",
+      "tex": "15{,}861",
+      "word": "fifteen thousand eight hundred sixty-one"
+    },
+    "len7_ez0": {
+      "auxiliary": true,
+      "key": "len7_ez0",
+      "note": "",
+      "ratio": null,
+      "raw": "83707",
+      "tex": "83{,}707",
+      "word": "eighty-three thousand seven hundred seven"
+    },
+    "len7_nontriv": {
+      "auxiliary": true,
+      "key": "len7_nontriv",
+      "note": "",
+      "ratio": null,
+      "raw": "5229",
+      "tex": "5229",
+      "word": "five thousand two hundred twenty-nine"
+    },
+    "len7_nonzero": {
+      "auxiliary": true,
+      "key": "len7_nonzero",
+      "note": "",
+      "ratio": null,
+      "raw": "2215",
+      "tex": "2215",
+      "word": "two thousand two hundred fifteen"
+    },
+    "len7_pairs": {
+      "auxiliary": true,
+      "key": "len7_pairs",
+      "note": "",
+      "ratio": null,
+      "raw": "85922",
+      "tex": "85{,}922",
+      "word": "eighty-five thousand nine hundred twenty-two"
+    },
+    "len7_sb_not_single": {
+      "auxiliary": true,
+      "key": "len7_sb_not_single",
+      "note": "",
+      "ratio": null,
+      "raw": "10632",
+      "tex": "10{,}632",
+      "word": "ten thousand six hundred thirty-two"
+    },
+    "len7_single": {
+      "auxiliary": true,
+      "key": "len7_single",
+      "note": "",
+      "ratio": null,
+      "raw": "78478",
+      "tex": "78{,}478",
+      "word": "seventy-eight thousand four hundred seventy-eight"
+    },
+    "len7_single_def26": {
+      "auxiliary": true,
+      "key": "len7_single_def26",
+      "note": "",
+      "ratio": null,
+      "raw": "67846",
+      "tex": "67{,}846",
+      "word": "sixty-seven thousand eight hundred forty-six"
+    },
+    "max_beyond_share_ceil_pct": {
+      "auxiliary": false,
+      "key": "max_beyond_share_ceil_pct",
+      "note": "",
+      "ratio": null,
+      "raw": "23.0",
+      "tex": "23.0",
+      "word": null
+    },
+    "mb_actual_ez": {
+      "auxiliary": false,
+      "key": "mb_actual_ez",
+      "note": "",
+      "ratio": null,
+      "raw": "-2",
+      "tex": "-2",
+      "word": "minus two"
+    },
+    "mb_cross_ez": {
+      "auxiliary": true,
+      "key": "mb_cross_ez",
+      "note": "",
+      "ratio": null,
+      "raw": "-1",
+      "tex": "-1",
+      "word": "minus one"
+    },
+    "min_beyond_share_floor_pct": {
+      "auxiliary": false,
+      "key": "min_beyond_share_floor_pct",
+      "note": "",
+      "ratio": null,
+      "raw": "18.9",
+      "tex": "18.9",
+      "word": null
+    },
+    "nontriv_share_pct": {
+      "auxiliary": false,
+      "key": "nontriv_share_pct",
+      "note": "",
+      "ratio": null,
+      "raw": "6.4",
+      "tex": "6.4",
+      "word": null
+    },
+    "poly_1_3_m1": {
+      "auxiliary": true,
+      "key": "poly_1_3_m1",
+      "note": "",
+      "ratio": null,
+      "raw": "-3",
+      "tex": "-3",
+      "word": "minus three"
+    },
+    "poly_1_3_m2": {
+      "auxiliary": true,
+      "key": "poly_1_3_m2",
+      "note": "",
+      "ratio": null,
+      "raw": "-7",
+      "tex": "-7",
+      "word": "minus seven"
+    },
+    "poly_1_3_m3": {
+      "auxiliary": true,
+      "key": "poly_1_3_m3",
+      "note": "",
+      "ratio": null,
+      "raw": "-13",
+      "tex": "-13",
+      "word": "minus thirteen"
+    },
+    "poly_1_3_p1": {
+      "auxiliary": true,
+      "key": "poly_1_3_p1",
+      "note": "",
+      "ratio": null,
+      "raw": "-1",
+      "tex": "-1",
+      "word": "minus one"
+    },
+    "poly_1_3_p2": {
+      "auxiliary": true,
+      "key": "poly_1_3_p2",
+      "note": "",
+      "ratio": null,
+      "raw": "-3",
+      "tex": "-3",
+      "word": "minus three"
+    },
+    "poly_1_3_p3": {
+      "auxiliary": true,
+      "key": "poly_1_3_p3",
+      "note": "",
+      "ratio": null,
+      "raw": "-7",
+      "tex": "-7",
+      "word": "minus seven"
+    },
+    "poly_1_3_z0": {
+      "auxiliary": true,
+      "key": "poly_1_3_z0",
+      "note": "",
+      "ratio": null,
+      "raw": "-1",
+      "tex": "-1",
+      "word": "minus one"
+    },
+    "poly_1_4_m1": {
+      "auxiliary": true,
+      "key": "poly_1_4_m1",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "poly_1_4_m2": {
+      "auxiliary": true,
+      "key": "poly_1_4_m2",
+      "note": "",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "poly_1_4_m3": {
+      "auxiliary": true,
+      "key": "poly_1_4_m3",
+      "note": "",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "poly_1_4_p1": {
+      "auxiliary": true,
+      "key": "poly_1_4_p1",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "poly_1_4_p2": {
+      "auxiliary": true,
+      "key": "poly_1_4_p2",
+      "note": "",
+      "ratio": null,
+      "raw": "-5",
+      "tex": "-5",
+      "word": "minus five"
+    },
+    "poly_1_4_p3": {
+      "auxiliary": true,
+      "key": "poly_1_4_p3",
+      "note": "",
+      "ratio": null,
+      "raw": "-20",
+      "tex": "-20",
+      "word": "minus twenty"
+    },
+    "poly_1_4_z0": {
+      "auxiliary": true,
+      "key": "poly_1_4_z0",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "poly_2_5_m1": {
+      "auxiliary": true,
+      "key": "poly_2_5_m1",
+      "note": "",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "poly_2_5_m2": {
+      "auxiliary": true,
+      "key": "poly_2_5_m2",
+      "note": "",
+      "ratio": null,
+      "raw": "26",
+      "tex": "26",
+      "word": "twenty-six"
+    },
+    "poly_2_5_m3": {
+      "auxiliary": true,
+      "key": "poly_2_5_m3",
+      "note": "",
+      "ratio": null,
+      "raw": "58",
+      "tex": "58",
+      "word": "fifty-eight"
+    },
+    "poly_2_5_p1": {
+      "auxiliary": true,
+      "key": "poly_2_5_p1",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "poly_2_5_p2": {
+      "auxiliary": true,
+      "key": "poly_2_5_p2",
+      "note": "",
+      "ratio": null,
+      "raw": "-2",
+      "tex": "-2",
+      "word": "minus two"
+    },
+    "poly_2_5_p3": {
+      "auxiliary": true,
+      "key": "poly_2_5_p3",
+      "note": "",
+      "ratio": null,
+      "raw": "-14",
+      "tex": "-14",
+      "word": "minus fourteen"
+    },
+    "poly_2_5_z0": {
+      "auxiliary": true,
+      "key": "poly_2_5_z0",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "poly_checked": {
+      "auxiliary": false,
+      "key": "poly_checked",
+      "note": "",
+      "ratio": null,
+      "raw": "580",
+      "tex": "580",
+      "word": "five hundred eighty"
+    },
+    "pos1_alpha": {
+      "auxiliary": true,
+      "key": "pos1_alpha",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": null
+    },
+    "pos1_lam": {
+      "auxiliary": true,
+      "key": "pos1_lam",
+      "note": "",
+      "ratio": null,
+      "raw": "2413",
+      "tex": "2413",
+      "word": null
+    },
+    "rec_checked": {
+      "auxiliary": false,
+      "key": "rec_checked",
+      "note": "",
+      "ratio": null,
+      "raw": "39",
+      "tex": "39",
+      "word": "thirty-nine"
+    },
+    "suffix_diag_checked": {
+      "auxiliary": false,
+      "key": "suffix_diag_checked",
+      "note": "",
+      "ratio": null,
+      "raw": "54",
+      "tex": "54",
+      "word": "fifty-four"
+    },
+    "total_beyond_prop33_ez0_le6": {
+      "auxiliary": true,
+      "key": "total_beyond_prop33_ez0_le6",
+      "note": "",
+      "ratio": null,
+      "raw": "1267",
+      "tex": "1267",
+      "word": "one thousand two hundred sixty-seven"
+    },
+    "total_beyond_prop33_ez0_le7": {
+      "auxiliary": false,
+      "key": "total_beyond_prop33_ez0_le7",
+      "note": "",
+      "ratio": null,
+      "raw": "17128",
+      "tex": "17{,}128",
+      "word": "seventeen thousand one hundred twenty-eight"
+    },
+    "total_ez0_pairs_le6": {
+      "auxiliary": true,
+      "key": "total_ez0_pairs_le6",
+      "note": "",
+      "ratio": null,
+      "raw": "6413",
+      "tex": "6413",
+      "word": "six thousand four hundred thirteen"
+    },
+    "total_ez0_pairs_le7": {
+      "auxiliary": false,
+      "key": "total_ez0_pairs_le7",
+      "note": "",
+      "ratio": null,
+      "raw": "90120",
+      "tex": "90{,}120",
+      "word": "ninety thousand one hundred twenty"
+    },
+    "total_indec_pairs_le6": {
+      "auxiliary": true,
+      "key": "total_indec_pairs_le6",
+      "note": "",
+      "ratio": null,
+      "raw": "6690",
+      "tex": "6690",
+      "word": "six thousand six hundred ninety"
+    },
+    "total_indec_pairs_le7": {
+      "auxiliary": false,
+      "key": "total_indec_pairs_le7",
+      "note": "",
+      "ratio": null,
+      "raw": "92612",
+      "tex": "92{,}612",
+      "word": "ninety-two thousand six hundred twelve"
+    },
+    "total_neg_le6": {
+      "auxiliary": false,
+      "key": "total_neg_le6",
+      "note": "",
+      "ratio": null,
+      "raw": "85",
+      "tex": "85",
+      "word": "eighty-five"
+    },
+    "total_neg_le7": {
+      "auxiliary": false,
+      "key": "total_neg_le7",
+      "note": "",
+      "ratio": null,
+      "raw": "1481",
+      "tex": "1481",
+      "word": "one thousand four hundred eighty-one"
+    },
+    "total_nontrivial_ez0_le7": {
+      "auxiliary": false,
+      "key": "total_nontrivial_ez0_le7",
+      "note": "",
+      "ratio": null,
+      "raw": "5753",
+      "tex": "5753",
+      "word": "five thousand seven hundred fifty-three"
+    },
+    "total_nonzero_le7": {
+      "auxiliary": false,
+      "key": "total_nonzero_le7",
+      "note": "",
+      "ratio": null,
+      "raw": "2492",
+      "tex": "2492",
+      "word": "two thousand four hundred ninety-two"
+    },
+    "total_pos_le6": {
+      "auxiliary": false,
+      "key": "total_pos_le6",
+      "note": "",
+      "ratio": null,
+      "raw": "192",
+      "tex": "192",
+      "word": "one hundred ninety-two"
+    },
+    "total_pos_le7": {
+      "auxiliary": false,
+      "key": "total_pos_le7",
+      "note": "",
+      "ratio": null,
+      "raw": "1011",
+      "tex": "1011",
+      "word": "one thousand eleven"
+    },
+    "total_sb_not_single_le7": {
+      "auxiliary": false,
+      "key": "total_sb_not_single_le7",
+      "note": "",
+      "ratio": null,
+      "raw": "11375",
+      "tex": "11{,}375",
+      "word": "eleven thousand three hundred seventy-five"
+    },
+    "total_single_block_ez0_le7": {
+      "auxiliary": false,
+      "key": "total_single_block_ez0_le7",
+      "note": "",
+      "ratio": null,
+      "raw": "84367",
+      "tex": "84{,}367",
+      "word": "eighty-four thousand three hundred sixty-seven"
+    },
+    "total_single_def26_le7": {
+      "auxiliary": false,
+      "key": "total_single_def26_le7",
+      "note": "",
+      "ratio": null,
+      "raw": "72992",
+      "tex": "72{,}992",
+      "word": "seventy-two thousand nine hundred ninety-two"
+    },
+    "twoblock_checked": {
+      "auxiliary": false,
+      "key": "twoblock_checked",
+      "note": "",
+      "ratio": null,
+      "raw": "843",
+      "tex": "843",
+      "word": "eight hundred forty-three"
+    },
+    "twoblock_nonzero_rhs": {
+      "auxiliary": false,
+      "key": "twoblock_nonzero_rhs",
+      "note": "",
+      "ratio": null,
+      "raw": "42",
+      "tex": "42",
+      "word": "forty-two"
+    },
+    "w21_2413_supports": {
+      "auxiliary": false,
+      "key": "w21_2413_supports",
+      "note": "",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    }
+  }
+}
