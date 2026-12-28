@@ -86,6 +86,11 @@
       "identifier": "https://doi.org/10.1016/j.disc.2018.02.012",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.46298/dmtcs.6380",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ]
 }
