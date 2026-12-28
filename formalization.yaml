@@ -92,6 +92,90 @@ sources:
     location: "https://arxiv.org/abs/2012.13795"
     relationship: background
     note: "PhD thesis, The Open University (2020), doi:10.21954/ou.ro.00011477; the section of the source TeX that surveys Smith's EZ formula was read directly; it does not resolve Conjecture 35."
+  - title: "The Moebius function of separable and decomposable permutations"
+    authors:
+      - "Alexander Burstein"
+      - "Vit Jelinek"
+      - "Eva Jelinkova"
+      - "Einar Steingrimsson"
+    id: "arXiv:1102.1611"
+    type: paper
+    location: "https://arxiv.org/abs/1102.1611"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "The Poset of Mesh Patterns"
+    authors:
+      - "Jason P. Smith"
+      - "Henning Ulfarsson"
+    id: "arXiv:1802.08672"
+    type: paper
+    location: "https://arxiv.org/abs/1802.08672"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "The poset of graphs ordered by induced containment"
+    authors:
+      - "Jason P. Smith"
+    id: "arXiv:1806.01821"
+    type: paper
+    location: "https://arxiv.org/abs/1806.01821"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Intervals of permutations and the principal Möbius function"
+    authors:
+      - "Robert Brignall"
+      - "David Marchant"
+    id: "arXiv:1806.10362"
+    type: paper
+    location: "https://arxiv.org/abs/1806.10362"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On the growth of the Möbius function of permutations"
+    authors:
+      - "Vít Jelínek"
+      - "Ida Kantor"
+      - "Jan Kynčl"
+      - "Martin Tancer"
+    id: "arXiv:1809.05774"
+    type: paper
+    location: "https://arxiv.org/abs/1809.05774"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Zeros of the Möbius function of permutations"
+    authors:
+      - "Robert Brignall"
+      - "Vít Jelínek"
+      - "Jan Kynčl"
+      - "David Marchant"
+    id: "arXiv:1810.05449"
+    type: paper
+    location: "https://arxiv.org/abs/1810.05449"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "2413-balloon permutations and the growth of the Möbius function"
+    authors:
+      - "David Marchant"
+    id: "arXiv:1812.05064"
+    type: paper
+    location: "https://arxiv.org/abs/1812.05064"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On intervals of the consecutive pattern poset"
+    authors:
+      - "Sergi Elizalde"
+      - "Peter R. W. Mcnamara"
+    id: "doi:10.46298/dmtcs.6380"
+    type: paper
+    location: "https://doi.org/10.46298/dmtcs.6380"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 

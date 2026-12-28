@@ -55,6 +55,15 @@ lake env lean SmithConjecture35/Verify.lean
 - D. Marchant, *On the Möbius function of permutations under the pattern containment order*, PhD thesis, The Open University (2020), `arXiv:2012.13795v1`, `doi:10.21954/ou.ro.00011477` (the section of the source TeX that surveys Smith's `EZ` formula was read directly; it does not resolve Conjecture 35).
 
 No prior proof or settlement of Conjecture 35 was found in the searches logged.
+- Alexander Burstein, Vit Jelinek, Eva Jelinkova, Einar Steingrimsson, "The Moebius function of separable and decomposable permutations" ([arXiv:1102.1611](https://arxiv.org/abs/1102.1611)).
+- Jason P. Smith, Henning Ulfarsson, "The Poset of Mesh Patterns" ([arXiv:1802.08672](https://arxiv.org/abs/1802.08672)).
+- Jason P. Smith, "The poset of graphs ordered by induced containment" ([arXiv:1806.01821](https://arxiv.org/abs/1806.01821)).
+- Robert Brignall, David Marchant, "Intervals of permutations and the principal Möbius function" ([arXiv:1806.10362](https://arxiv.org/abs/1806.10362)).
+- Vít Jelínek, Ida Kantor, Jan Kynčl, Martin Tancer, "On the growth of the Möbius function of permutations" ([arXiv:1809.05774](https://arxiv.org/abs/1809.05774)).
+- Robert Brignall, Vít Jelínek, Jan Kynčl, David Marchant, "Zeros of the Möbius function of permutations" ([arXiv:1810.05449](https://arxiv.org/abs/1810.05449)).
+- David Marchant, "2413-balloon permutations and the growth of the Möbius function" ([arXiv:1812.05064](https://arxiv.org/abs/1812.05064)).
+- J. P. Smith, *A Formula for the Möbius function of the Permutation Poset Based on a Topological Decomposition*, `arXiv:1506.04406v3` (revised 22 May 2017, read in full from PDF and LaTeX source): Definitions 1, 3, 6, 8, displayed definition of `EZ` (p. 8), Theorem 19, Definition 26, Proposition 27, Definition 28, Propositions 32–34, and Conjecture 35 (p. 16). In v1 and v2 the number 35 labels a different conjecture ([doi:10.1016/j.aam.2017.06.002](https://doi.org/10.1016/j.aam.2017.06.002)).
+- Sergi Elizalde, Peter R. W. Mcnamara, "On intervals of the consecutive pattern poset" ([doi:10.46298/dmtcs.6380](https://doi.org/10.46298/dmtcs.6380)).
 
 ## Disclosure
 
